@@ -13,6 +13,8 @@ when the receiver flies at drone altitude over poorly conducting mountainous ter
 ## Contents
 - **3D view**: Parâng terrain, a drone above Păpușa Peak and a car on the ground, with WGS84 coordinates,
   altitude above sea level, height above ground and the estimated eLoran error.
+- **AI daily simulation**: thousands of new random situations every day; a machine-learning emulator learns from all days
+  and maps the highest height above ground that keeps the 95 % eLoran error under 10 m or 20 m.
 - **Calculator**: DeMinco height-gain factor (NTIA 86-203), computed live.
 - **Homogeneous ground**: precomputed LFMF (ITU-R P.368) and GRWAVE results.
 - **Chain 7990**: geometry of the former Loran-C stations, used only as a hypothetical example.

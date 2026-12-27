@@ -1,6 +1,6 @@
 """incarca.py - citeste rezultatele precalculate (JSON) pentru aplicatie.
 
-Ce face : intoarce tabele pandas din rezultate/e02, e05, e06, e08, e10 si statiile.
+Ce face : intoarce tabele pandas din rezultate/e02, e05, e06, e08, e10, ai/ si statiile.
 Citeste : ../rezultate/*.json, ../date/statii_lant_7990_mediterana.json
 Scrie   : nimic.
 Apelat de: app.py
@@ -62,3 +62,13 @@ def dem_3d():
 def pondere():
     """Eroarea cu ponderea radiala (e08)."""
     return _json(REZ / "e08_pondere_radiala.json")
+
+
+def ai_recomandari():
+    """Daily AI recommendations (ai_s02_invata)."""
+    return _json(REZ / "ai" / "recomandari.json")
+
+
+def ai_jurnal():
+    """Daily AI learning log."""
+    return _json(REZ / "ai" / "jurnal_invatare.json")
