@@ -42,6 +42,7 @@ file = st.tabs(["3D view", "AI daily simulation", "About", "Calculator", "Homoge
 with file[0]:
     vedere3d.afiseaza()
     sezon_dif.afiseaza()
+    sezon_dif.subteran()
 
 # ---------------------------------------------------------------- AI daily simulation
 with file[1]:

@@ -50,3 +50,36 @@ def afiseaza():
                    "distance and, 10–20 km away, can exceed the uncorrected error (different ground under the two "
                    "receivers). Mean / max over 4 directions. Only the height effect is modelled; ground ASF and its "
                    "time variation, which differential eLoran is designed to correct, are not.")
+
+
+def subteran():
+    with st.expander("Underground: could eLoran be received in tunnels or mines? (literature check, 27 Dec 2026)"):
+        st.dataframe(pd.DataFrame([
+            ("Crystalline rock (0.1 mS/m)", 228, 64.5, -3.8, -0.70),
+            ("Sediment (3 mS/m)", 29, 3.4, -29.5, -0.11),
+            ("Graphitic schist, 100 Ω·m", 16, 0.19, -54.4, -0.058),
+            ("Graphitic schist, 10 Ω·m", 5, "≈0", -172.5, -0.018),
+            ("Very graphite-rich schist, ~30 S/m", 0.3, "≈0", "<-1000", -0.001)],
+            columns=["Rock", "1/e depth at 100 kHz (m)", "Field left at 100 m (%)", "Loss at 100 m (dB)",
+                     "Height effect at 1000 m (µs)"]), hide_index=True, width="stretch")
+        st.markdown("""
+- **Physics.** At 100 kHz the field decays with depth more slowly in poorly conducting rock (1/e depth about 230 m in
+  crystalline rock) and very fast in conducting rock. The values above are for a plane wave in uniform rock (two methods:
+  exact formula and, for conducting rock, the classical skin-depth formula 503·√(ρ/f), which agree; for crystalline rock
+  the classical formula does not apply because displacement currents are not negligible). Tunnel geometry, antenna type
+  (H-field loop) and underground noise are not modelled.
+- **Published evidence found so far** (not yet read in full):
+  - a 2017 paper, *Possible applications of eLoran system for positioning and timing synchronization in underground
+    mining*, reports Loran signal levels measured outdoors, indoors and underground, with a moderate drop underground;
+  - patent applications on Loran-based underground geolocation (e.g. US 2009/0146864 A1) report reception in a tunnel
+    about 45 m deep with an H-field antenna; these are the inventors' own claims, not independent peer-reviewed results.
+- **Graphite.** The Parâng area contains graphite: the Baia de Fier deposit, on the southern side of the massif, which the
+  Romanian government decided in 2026 to reopen (press reports). Graphitic schists conduct far better than ordinary
+  crystalline rock: about 10–100 Ω·m in a textbook table based on Telford et al. (1990) (to be checked in the original),
+  and up to about 30 S/m in very graphite-rich samples (*Complex conductivity of graphitic schists and sandstones*,
+  JGR Solid Earth 2019, doi:10.1029/2019JB017628). Two consequences: (1) inside graphitic rock the signal would be lost
+  within metres to tens of metres; (2) above it, the height effect would be locally much smaller. The 1:5M geological map
+  (IGME5000) used here does not resolve such lenses, so the ground classes near graphite bodies are uncertain.
+- **Status:** plausible in poorly conducting rock and at moderate depth; not shown for graphitic rock. No measurement
+  was made by this project.
+""")
