@@ -1,0 +1,292 @@
+{
+ "f_MHz": 0.1,
+ "eps": 15.0,
+ "referinta_h_m": 1.5,
+ "HDOP": 0.898,
+ "statii_sintetice": [
+  {
+   "nume": "A",
+   "azimut_grade": 250,
+   "distanta_km": 650
+  },
+  {
+   "nume": "B",
+   "azimut_grade": 330,
+   "distanta_km": 550
+  },
+  {
+   "nume": "C",
+   "azimut_grade": 30,
+   "distanta_km": 600
+  },
+  {
+   "nume": "D",
+   "azimut_grade": 110,
+   "distanta_km": 500
+  },
+  {
+   "nume": "E",
+   "azimut_grade": 180,
+   "distanta_km": 450
+  }
+ ],
+ "ipoteza": "efectul inaltimii = traseu omogen cu solul de sub receptor pe directia statiei (varianta B)",
+ "nota": "eroarea = cat se deplaseaza pozitia daca harta ASF de la sol se aplica dronei fara corectie",
+ "rezultate": [
+  {
+   "scenariu": "acelasi_sol_munte_0.3",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "A": -0.0429,
+    "B": -0.0429,
+    "C": -0.0429,
+    "D": -0.0429,
+    "E": -0.0429
+   },
+   "eroare_oriz_m_liniar": 0.0,
+   "eroare_oriz_m_neliniar": 0.0,
+   "est_m": -0.0,
+   "nord_m": 0.0,
+   "ceas_absorbit_m": -12.85,
+   "rezidual_max_m": 0.0
+  },
+  {
+   "scenariu": "acelasi_sol_munte_0.3",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "A": -0.1889,
+    "B": -0.1886,
+    "C": -0.1888,
+    "D": -0.1884,
+    "E": -0.1882
+   },
+   "eroare_oriz_m_liniar": 0.07,
+   "eroare_oriz_m_neliniar": 0.07,
+   "est_m": -0.05,
+   "nord_m": 0.06,
+   "ceas_absorbit_m": -56.54,
+   "rezidual_max_m": 0.07
+  },
+  {
+   "scenariu": "acelasi_sol_munte_0.3",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "A": -0.3996,
+    "B": -0.3986,
+    "C": -0.3992,
+    "D": -0.3978,
+    "E": -0.3968
+   },
+   "eroare_oriz_m_liniar": 0.3,
+   "eroare_oriz_m_neliniar": 0.3,
+   "est_m": -0.18,
+   "nord_m": 0.24,
+   "ceas_absorbit_m": -119.44,
+   "rezidual_max_m": 0.28
+  },
+  {
+   "scenariu": "acelasi_sol_campie_3",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "A": -0.0122,
+    "B": -0.0122,
+    "C": -0.0122,
+    "D": -0.0122,
+    "E": -0.0122
+   },
+   "eroare_oriz_m_liniar": 0.0,
+   "eroare_oriz_m_neliniar": 0.0,
+   "est_m": -0.0,
+   "nord_m": 0.0,
+   "ceas_absorbit_m": -3.65,
+   "rezidual_max_m": 0.0
+  },
+  {
+   "scenariu": "acelasi_sol_campie_3",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "A": -0.0508,
+    "B": -0.0507,
+    "C": -0.0507,
+    "D": -0.0507,
+    "E": -0.0506
+   },
+   "eroare_oriz_m_liniar": 0.02,
+   "eroare_oriz_m_neliniar": 0.02,
+   "est_m": -0.01,
+   "nord_m": 0.02,
+   "ceas_absorbit_m": -15.2,
+   "rezidual_max_m": 0.02
+  },
+  {
+   "scenariu": "acelasi_sol_campie_3",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "A": -0.1003,
+    "B": -0.1,
+    "C": -0.1001,
+    "D": -0.0998,
+    "E": -0.0995
+   },
+   "eroare_oriz_m_liniar": 0.09,
+   "eroare_oriz_m_neliniar": 0.09,
+   "est_m": -0.05,
+   "nord_m": 0.07,
+   "ceas_absorbit_m": -29.96,
+   "rezidual_max_m": 0.08
+  },
+  {
+   "scenariu": "nord_munte_0.3_sud_campie_3",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "A": -0.0122,
+    "B": -0.0429,
+    "C": -0.0429,
+    "D": -0.0122,
+    "E": -0.0122
+   },
+   "eroare_oriz_m_liniar": 5.77,
+   "eroare_oriz_m_neliniar": 5.77,
+   "est_m": -0.0,
+   "nord_m": 5.77,
+   "ceas_absorbit_m": -7.28,
+   "rezidual_max_m": 2.14
+  },
+  {
+   "scenariu": "nord_munte_0.3_sud_campie_3",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "A": -0.0508,
+    "B": -0.1886,
+    "C": -0.1888,
+    "D": -0.0507,
+    "E": -0.0506
+   },
+   "eroare_oriz_m_liniar": 25.94,
+   "eroare_oriz_m_neliniar": 25.93,
+   "est_m": -0.02,
+   "nord_m": 25.93,
+   "ceas_absorbit_m": -31.49,
+   "rezidual_max_m": 9.61
+  },
+  {
+   "scenariu": "nord_munte_0.3_sud_campie_3",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "A": -0.1003,
+    "B": -0.3986,
+    "C": -0.3992,
+    "D": -0.0998,
+    "E": -0.0995
+   },
+   "eroare_oriz_m_liniar": 56.2,
+   "eroare_oriz_m_neliniar": 56.2,
+   "est_m": -0.03,
+   "nord_m": 56.2,
+   "ceas_absorbit_m": -65.25,
+   "rezidual_max_m": 20.77
+  },
+  {
+   "scenariu": "nord_munte_0.1_sud_campie_3",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "A": -0.0122,
+    "B": -0.0749,
+    "C": -0.0749,
+    "D": -0.0122,
+    "E": -0.0122
+   },
+   "eroare_oriz_m_liniar": 11.78,
+   "eroare_oriz_m_neliniar": 11.78,
+   "est_m": -0.0,
+   "nord_m": 11.78,
+   "ceas_absorbit_m": -11.05,
+   "rezidual_max_m": 4.37
+  },
+  {
+   "scenariu": "nord_munte_0.1_sud_campie_3",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "A": -0.0508,
+    "B": -0.3296,
+    "C": -0.3297,
+    "D": -0.0507,
+    "E": -0.0506
+   },
+   "eroare_oriz_m_liniar": 52.42,
+   "eroare_oriz_m_neliniar": 52.42,
+   "est_m": -0.01,
+   "nord_m": 52.42,
+   "ceas_absorbit_m": -48.14,
+   "rezidual_max_m": 19.44
+  },
+  {
+   "scenariu": "nord_munte_0.1_sud_campie_3",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "A": -0.1003,
+    "B": -0.683,
+    "C": -0.6834,
+    "D": -0.0998,
+    "E": -0.0995
+   },
+   "eroare_oriz_m_liniar": 109.61,
+   "eroare_oriz_m_neliniar": 109.61,
+   "est_m": -0.04,
+   "nord_m": 109.61,
+   "ceas_absorbit_m": -98.84,
+   "rezidual_max_m": 40.6
+  },
+  {
+   "scenariu": "doar_C_munte_0.1_rest_campie_3",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "A": -0.0122,
+    "B": -0.0122,
+    "C": -0.0749,
+    "D": -0.0122,
+    "E": -0.0122
+   },
+   "eroare_oriz_m_liniar": 7.2,
+   "eroare_oriz_m_neliniar": 7.2,
+   "est_m": 4.15,
+   "nord_m": 5.89,
+   "ceas_absorbit_m": -7.35,
+   "rezidual_max_m": 7.92
+  },
+  {
+   "scenariu": "doar_C_munte_0.1_rest_campie_3",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "A": -0.0508,
+    "B": -0.0507,
+    "C": -0.3297,
+    "D": -0.0507,
+    "E": -0.0506
+   },
+   "eroare_oriz_m_liniar": 32.05,
+   "eroare_oriz_m_neliniar": 32.05,
+   "est_m": 18.44,
+   "nord_m": 26.22,
+   "ceas_absorbit_m": -31.67,
+   "rezidual_max_m": 35.25
+  },
+  {
+   "scenariu": "doar_C_munte_0.1_rest_campie_3",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "A": -0.1003,
+    "B": -0.1,
+    "C": -0.6834,
+    "D": -0.0998,
+    "E": -0.0995
+   },
+   "eroare_oriz_m_liniar": 67.03,
+   "eroare_oriz_m_neliniar": 67.03,
+   "est_m": 38.53,
+   "nord_m": 54.85,
+   "ceas_absorbit_m": -64.4,
+   "rezidual_max_m": 73.71
+  }
+ ]
+}

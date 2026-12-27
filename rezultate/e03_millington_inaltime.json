@@ -1,0 +1,684 @@
+{
+ "f_MHz": 0.1,
+ "eps": 15.0,
+ "d_km": 500,
+ "referinta_h_m": 1.5,
+ "metoda": "Millington (P.368 Anexa 2) pe dB si faza; inaltimi reale in fiecare termen [de verificat]",
+ "pamant": "neted; doua sectiuni omogene; emitator la sol",
+ "nota": "dtau negativ = semnal mai devreme la receptorul ridicat",
+ "omogen": [
+  {
+   "sigma": 0.0001,
+   "h_m": 120.0,
+   "dtau_us": -0.0748
+  },
+  {
+   "sigma": 0.0001,
+   "h_m": 500.0,
+   "dtau_us": -0.3295
+  },
+  {
+   "sigma": 0.0001,
+   "h_m": 1000.0,
+   "dtau_us": -0.6825
+  },
+  {
+   "sigma": 0.0003,
+   "h_m": 120.0,
+   "dtau_us": -0.0429
+  },
+  {
+   "sigma": 0.0003,
+   "h_m": 500.0,
+   "dtau_us": -0.1884
+  },
+  {
+   "sigma": 0.0003,
+   "h_m": 1000.0,
+   "dtau_us": -0.3978
+  },
+  {
+   "sigma": 0.003,
+   "h_m": 120.0,
+   "dtau_us": -0.0122
+  },
+  {
+   "sigma": 0.003,
+   "h_m": 500.0,
+   "dtau_us": -0.0507
+  },
+  {
+   "sigma": 0.003,
+   "h_m": 1000.0,
+   "dtau_us": -0.0998
+  }
+ ],
+ "controale": [
+  {
+   "caz": "campie_apoi_munte",
+   "L_km": 0,
+   "dif_faza_rad": 0.0
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "L_km": 500,
+   "dif_faza_rad": 0.0
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "L_km": 0,
+   "dif_faza_rad": 0.0
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "L_km": 500,
+   "dif_faza_rad": 0.0
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "L_km": 0,
+   "dif_faza_rad": 0.0
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "L_km": 500,
+   "dif_faza_rad": 0.0
+  }
+ ],
+ "rezultate": [
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 0,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0122,
+   "ddB_lfmf": -0.064,
+   "dtau_us_grwave": -0.0121,
+   "dif_us": 0.0001
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 0,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.0507,
+   "ddB_lfmf": -0.258,
+   "dtau_us_grwave": -0.0504,
+   "dif_us": 0.0003
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 0,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.0998,
+   "ddB_lfmf": -0.489,
+   "dtau_us_grwave": -0.0987,
+   "dif_us": 0.0011
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 25,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0274,
+   "ddB_lfmf": -0.115
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 25,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1158,
+   "ddB_lfmf": -0.442
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 25,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.2308,
+   "ddB_lfmf": -0.774
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 50,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0274,
+   "ddB_lfmf": -0.116
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 50,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1168,
+   "ddB_lfmf": -0.453
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 50,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.2352,
+   "ddB_lfmf": -0.811
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 100,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0274,
+   "ddB_lfmf": -0.116
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 100,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1177,
+   "ddB_lfmf": -0.461
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 100,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.2408,
+   "ddB_lfmf": -0.84
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 200,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0275,
+   "ddB_lfmf": -0.117,
+   "dtau_us_grwave": -0.0274,
+   "dif_us": 0.0001
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 200,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.119,
+   "ddB_lfmf": -0.467,
+   "dtau_us_grwave": -0.1185,
+   "dif_us": 0.0005
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 200,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.2463,
+   "ddB_lfmf": -0.862,
+   "dtau_us_grwave": -0.2446,
+   "dif_us": 0.0017
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 500,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0429,
+   "ddB_lfmf": -0.17,
+   "dtau_us_grwave": -0.0428,
+   "dif_us": 0.0001
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 500,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1884,
+   "ddB_lfmf": -0.68,
+   "dtau_us_grwave": -0.1877,
+   "dif_us": 0.0007
+  },
+  {
+   "caz": "campie_apoi_munte",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0003,
+   "d_km": 500,
+   "L_km": 500,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.3978,
+   "ddB_lfmf": -1.246,
+   "dtau_us_grwave": -0.3953,
+   "dif_us": 0.0025
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 0,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0122,
+   "ddB_lfmf": -0.064,
+   "dtau_us_grwave": -0.0121,
+   "dif_us": 0.0001
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 0,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.0507,
+   "ddB_lfmf": -0.258,
+   "dtau_us_grwave": -0.0504,
+   "dif_us": 0.0003
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 0,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.0998,
+   "ddB_lfmf": -0.489,
+   "dtau_us_grwave": -0.0987,
+   "dif_us": 0.0011
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 25,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0431,
+   "ddB_lfmf": -0.116
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 25,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.181,
+   "ddB_lfmf": -0.402
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 25,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.3532,
+   "ddB_lfmf": -0.595
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 50,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0432,
+   "ddB_lfmf": -0.117
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 50,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1843,
+   "ddB_lfmf": -0.416
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 50,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.3671,
+   "ddB_lfmf": -0.632
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 100,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0433,
+   "ddB_lfmf": -0.117
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 100,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.187,
+   "ddB_lfmf": -0.424
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 100,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.3791,
+   "ddB_lfmf": -0.647
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 200,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0435,
+   "ddB_lfmf": -0.117,
+   "dtau_us_grwave": -0.0434,
+   "dif_us": 0.0001
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 200,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1894,
+   "ddB_lfmf": -0.424,
+   "dtau_us_grwave": -0.1888,
+   "dif_us": 0.0006
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 200,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.3884,
+   "ddB_lfmf": -0.638,
+   "dtau_us_grwave": -0.3866,
+   "dif_us": 0.0018
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 500,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0748,
+   "ddB_lfmf": -0.171,
+   "dtau_us_grwave": -0.0747,
+   "dif_us": 0.0001
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 500,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.3295,
+   "ddB_lfmf": -0.589,
+   "dtau_us_grwave": -0.3285,
+   "dif_us": 0.001
+  },
+  {
+   "caz": "campie_apoi_munte_slab",
+   "sigma1": 0.003,
+   "sigma2_sub_receptor": 0.0001,
+   "d_km": 500,
+   "L_km": 500,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.6825,
+   "ddB_lfmf": -0.773,
+   "dtau_us_grwave": -0.6795,
+   "dif_us": 0.003
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 0,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0429,
+   "ddB_lfmf": -0.17,
+   "dtau_us_grwave": -0.0428,
+   "dif_us": 0.0001
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 0,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1884,
+   "ddB_lfmf": -0.68,
+   "dtau_us_grwave": -0.1877,
+   "dif_us": 0.0007
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 0,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.3978,
+   "ddB_lfmf": -1.246,
+   "dtau_us_grwave": -0.3953,
+   "dif_us": 0.0025
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 25,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0277,
+   "ddB_lfmf": -0.118
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 25,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1233,
+   "ddB_lfmf": -0.496
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 25,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.2668,
+   "ddB_lfmf": -0.961
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 50,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0277,
+   "ddB_lfmf": -0.118
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 50,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1223,
+   "ddB_lfmf": -0.485
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 50,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.2624,
+   "ddB_lfmf": -0.924
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 100,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0276,
+   "ddB_lfmf": -0.117
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 100,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1214,
+   "ddB_lfmf": -0.477
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 100,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.2568,
+   "ddB_lfmf": -0.894
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 200,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0275,
+   "ddB_lfmf": -0.117,
+   "dtau_us_grwave": -0.0275,
+   "dif_us": 0.0
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 200,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.1201,
+   "ddB_lfmf": -0.471,
+   "dtau_us_grwave": -0.1196,
+   "dif_us": 0.0005
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 200,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.2513,
+   "ddB_lfmf": -0.873,
+   "dtau_us_grwave": -0.2494,
+   "dif_us": 0.0019
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 500,
+   "h_m": 120.0,
+   "dtau_us_lfmf": -0.0122,
+   "ddB_lfmf": -0.064,
+   "dtau_us_grwave": -0.0121,
+   "dif_us": 0.0001
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 500,
+   "h_m": 500.0,
+   "dtau_us_lfmf": -0.0507,
+   "ddB_lfmf": -0.258,
+   "dtau_us_grwave": -0.0504,
+   "dif_us": 0.0003
+  },
+  {
+   "caz": "munte_apoi_campie",
+   "sigma1": 0.0003,
+   "sigma2_sub_receptor": 0.003,
+   "d_km": 500,
+   "L_km": 500,
+   "h_m": 1000.0,
+   "dtau_us_lfmf": -0.0998,
+   "ddB_lfmf": -0.489,
+   "dtau_us_grwave": -0.0987,
+   "dif_us": 0.0011
+  }
+ ]
+}

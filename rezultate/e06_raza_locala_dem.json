@@ -1,0 +1,2577 @@
+{
+ "regula_sol": "ILUSTRATIVA: >=1000 m 0,1 mS/m; 500-1000 m 1 mS/m; <500 m 3 mS/m",
+ "ipoteza": "varianta B; efect de inaltime = medie ponderata pe raza r; Pamant neted intre statie si zona locala",
+ "dem": "Copernicus DEM GLO-30 (decupaj v0.2, 45.0-45.6 N, 23.2-24.0 E)",
+ "profile": [
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.2,
+     "z_mediu_m": 1869,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    },
+    "Lampedusa": {
+     "azimut": 224.8,
+     "z_mediu_m": 1866,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    },
+    "Kargabarun": {
+     "azimut": 143.4,
+     "z_mediu_m": 1951,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 264.9,
+     "z_mediu_m": 1845,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    }
+   }
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.2,
+     "z_mediu_m": 1742,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    },
+    "Lampedusa": {
+     "azimut": 224.8,
+     "z_mediu_m": 1725,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    },
+    "Kargabarun": {
+     "azimut": 143.4,
+     "z_mediu_m": 1816,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 264.9,
+     "z_mediu_m": 1711,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    }
+   }
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.2,
+     "z_mediu_m": 1507,
+     "frac_munte": 0.958,
+     "frac_deal": 0.042,
+     "frac_campie": 0.0
+    },
+    "Lampedusa": {
+     "azimut": 224.8,
+     "z_mediu_m": 1461,
+     "frac_munte": 0.952,
+     "frac_deal": 0.048,
+     "frac_campie": 0.0
+    },
+    "Kargabarun": {
+     "azimut": 143.4,
+     "z_mediu_m": 1662,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 264.9,
+     "z_mediu_m": 1633,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    }
+   }
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.2,
+     "z_mediu_m": 1361,
+     "frac_munte": 0.9,
+     "frac_deal": 0.1,
+     "frac_campie": 0.0
+    },
+    "Lampedusa": {
+     "azimut": 224.8,
+     "z_mediu_m": 1335,
+     "frac_munte": 0.939,
+     "frac_deal": 0.061,
+     "frac_campie": 0.0
+    },
+    "Kargabarun": {
+     "azimut": 143.4,
+     "z_mediu_m": 1520,
+     "frac_munte": 0.97,
+     "frac_deal": 0.03,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 264.9,
+     "z_mediu_m": 1595,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    }
+   }
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.2,
+     "z_mediu_m": 1181,
+     "frac_munte": 0.677,
+     "frac_deal": 0.323,
+     "frac_campie": 0.0
+    },
+    "Lampedusa": {
+     "azimut": 224.8,
+     "z_mediu_m": 1204,
+     "frac_munte": 0.797,
+     "frac_deal": 0.203,
+     "frac_campie": 0.0
+    },
+    "Kargabarun": {
+     "azimut": 143.4,
+     "z_mediu_m": 1192,
+     "frac_munte": 0.548,
+     "frac_deal": 0.452,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 264.9,
+     "z_mediu_m": 1524,
+     "frac_munte": 1.0,
+     "frac_deal": 0.0,
+     "frac_campie": 0.0
+    }
+   }
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.2,
+     "z_mediu_m": 1042,
+     "frac_munte": 0.542,
+     "frac_deal": 0.315,
+     "frac_campie": 0.143
+    },
+    "Lampedusa": {
+     "azimut": 224.8,
+     "z_mediu_m": 1080,
+     "frac_munte": 0.638,
+     "frac_deal": 0.304,
+     "frac_campie": 0.058
+    },
+    "Kargabarun": {
+     "azimut": 143.4,
+     "z_mediu_m": 1069,
+     "frac_munte": 0.439,
+     "frac_deal": 0.561,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 264.9,
+     "z_mediu_m": 1423,
+     "frac_munte": 0.91,
+     "frac_deal": 0.079,
+     "frac_campie": 0.011
+    }
+   }
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.1,
+     "z_mediu_m": 1002,
+     "frac_munte": 0.42,
+     "frac_deal": 0.58,
+     "frac_campie": 0.0
+    },
+    "Lampedusa": {
+     "azimut": 224.7,
+     "z_mediu_m": 994,
+     "frac_munte": 0.38,
+     "frac_deal": 0.62,
+     "frac_campie": 0.0
+    },
+    "Kargabarun": {
+     "azimut": 142.7,
+     "z_mediu_m": 967,
+     "frac_munte": 0.38,
+     "frac_deal": 0.62,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 265.0,
+     "z_mediu_m": 1004,
+     "frac_munte": 0.44,
+     "frac_deal": 0.56,
+     "frac_campie": 0.0
+    }
+   }
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.1,
+     "z_mediu_m": 1138,
+     "frac_munte": 0.712,
+     "frac_deal": 0.288,
+     "frac_campie": 0.0
+    },
+    "Lampedusa": {
+     "azimut": 224.7,
+     "z_mediu_m": 1130,
+     "frac_munte": 0.697,
+     "frac_deal": 0.303,
+     "frac_campie": 0.0
+    },
+    "Kargabarun": {
+     "azimut": 142.7,
+     "z_mediu_m": 1101,
+     "frac_munte": 0.697,
+     "frac_deal": 0.303,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 265.0,
+     "z_mediu_m": 1061,
+     "frac_munte": 0.545,
+     "frac_deal": 0.455,
+     "frac_campie": 0.0
+    }
+   }
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.1,
+     "z_mediu_m": 1302,
+     "frac_munte": 0.885,
+     "frac_deal": 0.115,
+     "frac_campie": 0.0
+    },
+    "Lampedusa": {
+     "azimut": 224.7,
+     "z_mediu_m": 1299,
+     "frac_munte": 0.879,
+     "frac_deal": 0.121,
+     "frac_campie": 0.0
+    },
+    "Kargabarun": {
+     "azimut": 142.7,
+     "z_mediu_m": 1177,
+     "frac_munte": 0.879,
+     "frac_deal": 0.121,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 265.0,
+     "z_mediu_m": 1301,
+     "frac_munte": 0.818,
+     "frac_deal": 0.182,
+     "frac_campie": 0.0
+    }
+   }
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.1,
+     "z_mediu_m": 1164,
+     "frac_munte": 0.77,
+     "frac_deal": 0.23,
+     "frac_campie": 0.0
+    },
+    "Lampedusa": {
+     "azimut": 224.7,
+     "z_mediu_m": 1203,
+     "frac_munte": 0.906,
+     "frac_deal": 0.094,
+     "frac_campie": 0.0
+    },
+    "Kargabarun": {
+     "azimut": 142.7,
+     "z_mediu_m": 1026,
+     "frac_munte": 0.458,
+     "frac_deal": 0.542,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 265.0,
+     "z_mediu_m": 1330,
+     "frac_munte": 0.861,
+     "frac_deal": 0.139,
+     "frac_campie": 0.0
+    }
+   }
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.1,
+     "z_mediu_m": 865,
+     "frac_munte": 0.385,
+     "frac_deal": 0.38,
+     "frac_campie": 0.235
+    },
+    "Lampedusa": {
+     "azimut": 224.7,
+     "z_mediu_m": 918,
+     "frac_munte": 0.467,
+     "frac_deal": 0.356,
+     "frac_campie": 0.177
+    },
+    "Kargabarun": {
+     "azimut": 142.7,
+     "z_mediu_m": 820,
+     "frac_munte": 0.229,
+     "frac_deal": 0.771,
+     "frac_campie": 0.0
+    },
+    "Estartit": {
+     "azimut": 265.0,
+     "z_mediu_m": 1056,
+     "frac_munte": 0.459,
+     "frac_deal": 0.512,
+     "frac_campie": 0.029
+    }
+   }
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "statii": {
+    "Sellia Marina": {
+     "azimut": 221.1,
+     "z_mediu_m": 758,
+     "frac_munte": 0.308,
+     "frac_deal": 0.304,
+     "frac_campie": 0.388
+    },
+    "Lampedusa": {
+     "azimut": 224.7,
+     "z_mediu_m": 808,
+     "frac_munte": 0.373,
+     "frac_deal": 0.285,
+     "frac_campie": 0.342
+    },
+    "Kargabarun": {
+     "azimut": 142.7,
+     "z_mediu_m": 741,
+     "frac_munte": 0.183,
+     "frac_deal": 0.628,
+     "frac_campie": 0.189
+    },
+    "Estartit": {
+     "azimut": 265.0,
+     "z_mediu_m": 1067,
+     "frac_munte": 0.525,
+     "frac_deal": 0.452,
+     "frac_campie": 0.023
+    }
+   }
+  }
+ ],
+ "rezultate": [
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0749,
+    "Lampedusa": -0.0749,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.01,
+   "eroare_oriz_m_neliniar": 0.01
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.33,
+    "Lampedusa": -0.33,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 0.08,
+   "eroare_oriz_m_neliniar": 0.08
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6843,
+    "Lampedusa": -0.6843,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0749,
+    "Lampedusa": -0.0749,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.01,
+   "eroare_oriz_m_neliniar": 0.01
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.33,
+    "Lampedusa": -0.33,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 0.08,
+   "eroare_oriz_m_neliniar": 0.08
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6843,
+    "Lampedusa": -0.6843,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0749,
+    "Lampedusa": -0.0749,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.01,
+   "eroare_oriz_m_neliniar": 0.01
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.33,
+    "Lampedusa": -0.33,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 0.08,
+   "eroare_oriz_m_neliniar": 0.08
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6843,
+    "Lampedusa": -0.6843,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0749,
+    "Lampedusa": -0.0749,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.01,
+   "eroare_oriz_m_neliniar": 0.01
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.33,
+    "Lampedusa": -0.33,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 0.08,
+   "eroare_oriz_m_neliniar": 0.08
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6843,
+    "Lampedusa": -0.6843,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0749,
+    "Lampedusa": -0.0749,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.01,
+   "eroare_oriz_m_neliniar": 0.01
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.33,
+    "Lampedusa": -0.33,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 0.08,
+   "eroare_oriz_m_neliniar": 0.08
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6843,
+    "Lampedusa": -0.6843,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0749,
+    "Lampedusa": -0.0749,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.01,
+   "eroare_oriz_m_neliniar": 0.01
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.33,
+    "Lampedusa": -0.33,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 0.08,
+   "eroare_oriz_m_neliniar": 0.08
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6843,
+    "Lampedusa": -0.6843,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0749,
+    "Lampedusa": -0.0749,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.01,
+   "eroare_oriz_m_neliniar": 0.01
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.33,
+    "Lampedusa": -0.33,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 0.08,
+   "eroare_oriz_m_neliniar": 0.08
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6843,
+    "Lampedusa": -0.6843,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0749,
+    "Lampedusa": -0.0749,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.01,
+   "eroare_oriz_m_neliniar": 0.01
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.33,
+    "Lampedusa": -0.33,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 0.08,
+   "eroare_oriz_m_neliniar": 0.08
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6843,
+    "Lampedusa": -0.6843,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0726,
+    "Lampedusa": -0.0723,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 1.57,
+   "eroare_oriz_m_neliniar": 1.57
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3199,
+    "Lampedusa": -0.3185,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 6.96,
+   "eroare_oriz_m_neliniar": 6.97
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6633,
+    "Lampedusa": -0.6604,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 14.44,
+   "eroare_oriz_m_neliniar": 14.44
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0745,
+    "Lampedusa": -0.0744,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3283,
+    "Lampedusa": -0.3279,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 1.18,
+   "eroare_oriz_m_neliniar": 1.18
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6808,
+    "Lampedusa": -0.6799,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 2.37,
+   "eroare_oriz_m_neliniar": 2.37
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0726,
+    "Lampedusa": -0.0723,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 1.57,
+   "eroare_oriz_m_neliniar": 1.57
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3199,
+    "Lampedusa": -0.3185,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 6.96,
+   "eroare_oriz_m_neliniar": 6.97
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6633,
+    "Lampedusa": -0.6604,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 14.44,
+   "eroare_oriz_m_neliniar": 14.44
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0745,
+    "Lampedusa": -0.0744,
+    "Kargabarun": -0.0749,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 0.27,
+   "eroare_oriz_m_neliniar": 0.27
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3283,
+    "Lampedusa": -0.3279,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 1.18,
+   "eroare_oriz_m_neliniar": 1.18
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6808,
+    "Lampedusa": -0.6799,
+    "Kargabarun": -0.6833,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 2.37,
+   "eroare_oriz_m_neliniar": 2.37
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0696,
+    "Lampedusa": -0.0717,
+    "Kargabarun": -0.0733,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 2.51,
+   "eroare_oriz_m_neliniar": 2.51
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3063,
+    "Lampedusa": -0.3157,
+    "Kargabarun": -0.3225,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 11.18,
+   "eroare_oriz_m_neliniar": 11.18
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6349,
+    "Lampedusa": -0.6544,
+    "Kargabarun": -0.6683,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 23.24,
+   "eroare_oriz_m_neliniar": 23.24
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0718,
+    "Lampedusa": -0.0732,
+    "Kargabarun": -0.0746,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 1.52,
+   "eroare_oriz_m_neliniar": 1.52
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3163,
+    "Lampedusa": -0.3227,
+    "Kargabarun": -0.3285,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 6.72,
+   "eroare_oriz_m_neliniar": 6.72
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6557,
+    "Lampedusa": -0.669,
+    "Kargabarun": -0.6808,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 13.93,
+   "eroare_oriz_m_neliniar": 13.93
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0694,
+    "Lampedusa": -0.0717,
+    "Kargabarun": -0.0733,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 2.57,
+   "eroare_oriz_m_neliniar": 2.57
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3056,
+    "Lampedusa": -0.3157,
+    "Kargabarun": -0.3225,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 11.43,
+   "eroare_oriz_m_neliniar": 11.43
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6334,
+    "Lampedusa": -0.6544,
+    "Kargabarun": -0.6683,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 23.76,
+   "eroare_oriz_m_neliniar": 23.76
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0718,
+    "Lampedusa": -0.0732,
+    "Kargabarun": -0.0746,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 1.53,
+   "eroare_oriz_m_neliniar": 1.53
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.316,
+    "Lampedusa": -0.3227,
+    "Kargabarun": -0.3285,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 6.8,
+   "eroare_oriz_m_neliniar": 6.8
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6552,
+    "Lampedusa": -0.669,
+    "Kargabarun": -0.6808,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 14.11,
+   "eroare_oriz_m_neliniar": 14.11
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0578,
+    "Lampedusa": -0.0641,
+    "Kargabarun": -0.0509,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 5.98,
+   "eroare_oriz_m_neliniar": 5.98
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2536,
+    "Lampedusa": -0.282,
+    "Kargabarun": -0.2228,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 26.69,
+   "eroare_oriz_m_neliniar": 26.69
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5249,
+    "Lampedusa": -0.5841,
+    "Kargabarun": -0.4602,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 55.66,
+   "eroare_oriz_m_neliniar": 55.66
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0676,
+    "Lampedusa": -0.0709,
+    "Kargabarun": -0.0661,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 2.46,
+   "eroare_oriz_m_neliniar": 2.46
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2977,
+    "Lampedusa": -0.3122,
+    "Kargabarun": -0.2907,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 10.97,
+   "eroare_oriz_m_neliniar": 10.97
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.617,
+    "Lampedusa": -0.6471,
+    "Kargabarun": -0.6019,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 22.85,
+   "eroare_oriz_m_neliniar": 22.85
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0576,
+    "Lampedusa": -0.0642,
+    "Kargabarun": -0.051,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 6.01,
+   "eroare_oriz_m_neliniar": 6.01
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2529,
+    "Lampedusa": -0.2823,
+    "Kargabarun": -0.2232,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 26.81,
+   "eroare_oriz_m_neliniar": 26.81
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5234,
+    "Lampedusa": -0.5848,
+    "Kargabarun": -0.4609,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 55.9,
+   "eroare_oriz_m_neliniar": 55.9
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0675,
+    "Lampedusa": -0.0709,
+    "Kargabarun": -0.0662,
+    "Estartit": -0.0749
+   },
+   "eroare_oriz_m_liniar": 2.49,
+   "eroare_oriz_m_neliniar": 2.49
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2973,
+    "Lampedusa": -0.3123,
+    "Kargabarun": -0.2909,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 11.09,
+   "eroare_oriz_m_neliniar": 11.08
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.616,
+    "Lampedusa": -0.6473,
+    "Kargabarun": -0.6023,
+    "Estartit": -0.6843
+   },
+   "eroare_oriz_m_liniar": 23.09,
+   "eroare_oriz_m_neliniar": 23.09
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0492,
+    "Lampedusa": -0.0551,
+    "Kargabarun": -0.0451,
+    "Estartit": -0.07
+   },
+   "eroare_oriz_m_liniar": 7.95,
+   "eroare_oriz_m_neliniar": 7.95
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2155,
+    "Lampedusa": -0.2418,
+    "Kargabarun": -0.1968,
+    "Estartit": -0.3083
+   },
+   "eroare_oriz_m_liniar": 35.41,
+   "eroare_oriz_m_neliniar": 35.41
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.4451,
+    "Lampedusa": -0.5002,
+    "Kargabarun": -0.406,
+    "Estartit": -0.639
+   },
+   "eroare_oriz_m_liniar": 73.88,
+   "eroare_oriz_m_neliniar": 73.88
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0641,
+    "Lampedusa": -0.0679,
+    "Kargabarun": -0.062,
+    "Estartit": -0.074
+   },
+   "eroare_oriz_m_liniar": 3.52,
+   "eroare_oriz_m_neliniar": 3.53
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.282,
+    "Lampedusa": -0.2987,
+    "Kargabarun": -0.2723,
+    "Estartit": -0.3261
+   },
+   "eroare_oriz_m_liniar": 15.71,
+   "eroare_oriz_m_neliniar": 15.71
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5841,
+    "Lampedusa": -0.619,
+    "Kargabarun": -0.5634,
+    "Estartit": -0.6761
+   },
+   "eroare_oriz_m_liniar": 32.74,
+   "eroare_oriz_m_neliniar": 32.74
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0491,
+    "Lampedusa": -0.0552,
+    "Kargabarun": -0.0452,
+    "Estartit": -0.07
+   },
+   "eroare_oriz_m_liniar": 7.97,
+   "eroare_oriz_m_neliniar": 7.97
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2149,
+    "Lampedusa": -0.2421,
+    "Kargabarun": -0.1971,
+    "Estartit": -0.3083
+   },
+   "eroare_oriz_m_liniar": 35.51,
+   "eroare_oriz_m_neliniar": 35.51
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.4439,
+    "Lampedusa": -0.5009,
+    "Kargabarun": -0.4066,
+    "Estartit": -0.639
+   },
+   "eroare_oriz_m_liniar": 74.1,
+   "eroare_oriz_m_neliniar": 74.11
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.064,
+    "Lampedusa": -0.0679,
+    "Kargabarun": -0.062,
+    "Estartit": -0.074
+   },
+   "eroare_oriz_m_liniar": 3.55,
+   "eroare_oriz_m_neliniar": 3.55
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2815,
+    "Lampedusa": -0.2989,
+    "Kargabarun": -0.2725,
+    "Estartit": -0.3261
+   },
+   "eroare_oriz_m_liniar": 15.83,
+   "eroare_oriz_m_neliniar": 15.83
+  },
+  {
+   "receptor": "Papusa",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.583,
+    "Lampedusa": -0.6193,
+    "Kargabarun": -0.5639,
+    "Estartit": -0.6761
+   },
+   "eroare_oriz_m_liniar": 32.99,
+   "eroare_oriz_m_neliniar": 32.99
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0441,
+    "Lampedusa": -0.042,
+    "Kargabarun": -0.042,
+    "Estartit": -0.0452
+   },
+   "eroare_oriz_m_liniar": 0.87,
+   "eroare_oriz_m_neliniar": 0.87
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.1927,
+    "Lampedusa": -0.1833,
+    "Kargabarun": -0.1829,
+    "Estartit": -0.1975
+   },
+   "eroare_oriz_m_liniar": 3.86,
+   "eroare_oriz_m_neliniar": 3.86
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3977,
+    "Lampedusa": -0.3782,
+    "Kargabarun": -0.3769,
+    "Estartit": -0.4079
+   },
+   "eroare_oriz_m_liniar": 8.05,
+   "eroare_oriz_m_neliniar": 8.03
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0289,
+    "Lampedusa": -0.0278,
+    "Kargabarun": -0.0567,
+    "Estartit": -0.0457
+   },
+   "eroare_oriz_m_liniar": 13.58,
+   "eroare_oriz_m_neliniar": 13.58
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.125,
+    "Lampedusa": -0.1201,
+    "Kargabarun": -0.2485,
+    "Estartit": -0.1999
+   },
+   "eroare_oriz_m_liniar": 60.56,
+   "eroare_oriz_m_neliniar": 60.56
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2566,
+    "Lampedusa": -0.2465,
+    "Kargabarun": -0.5138,
+    "Estartit": -0.413
+   },
+   "eroare_oriz_m_liniar": 126.25,
+   "eroare_oriz_m_neliniar": 126.26
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0441,
+    "Lampedusa": -0.042,
+    "Kargabarun": -0.042,
+    "Estartit": -0.0441
+   },
+   "eroare_oriz_m_liniar": 0.41,
+   "eroare_oriz_m_neliniar": 0.41
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.1927,
+    "Lampedusa": -0.1833,
+    "Kargabarun": -0.1829,
+    "Estartit": -0.1927
+   },
+   "eroare_oriz_m_liniar": 1.85,
+   "eroare_oriz_m_neliniar": 1.83
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3977,
+    "Lampedusa": -0.3782,
+    "Kargabarun": -0.3769,
+    "Estartit": -0.398
+   },
+   "eroare_oriz_m_liniar": 3.9,
+   "eroare_oriz_m_neliniar": 3.9
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0289,
+    "Lampedusa": -0.0278,
+    "Kargabarun": -0.0528,
+    "Estartit": -0.0452
+   },
+   "eroare_oriz_m_liniar": 12.49,
+   "eroare_oriz_m_neliniar": 12.49
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.125,
+    "Lampedusa": -0.1201,
+    "Kargabarun": -0.2313,
+    "Estartit": -0.1975
+   },
+   "eroare_oriz_m_liniar": 55.68,
+   "eroare_oriz_m_neliniar": 55.69
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 1,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2566,
+    "Lampedusa": -0.2465,
+    "Kargabarun": -0.4778,
+    "Estartit": -0.408
+   },
+   "eroare_oriz_m_liniar": 116.09,
+   "eroare_oriz_m_neliniar": 116.1
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0596,
+    "Lampedusa": -0.0588,
+    "Kargabarun": -0.0588,
+    "Estartit": -0.0508
+   },
+   "eroare_oriz_m_liniar": 4.09,
+   "eroare_oriz_m_neliniar": 4.09
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2618,
+    "Lampedusa": -0.2583,
+    "Kargabarun": -0.258,
+    "Estartit": -0.2224
+   },
+   "eroare_oriz_m_liniar": 18.27,
+   "eroare_oriz_m_neliniar": 18.27
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5421,
+    "Lampedusa": -0.5347,
+    "Kargabarun": -0.5336,
+    "Estartit": -0.4599
+   },
+   "eroare_oriz_m_liniar": 38.17,
+   "eroare_oriz_m_neliniar": 38.17
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0426,
+    "Lampedusa": -0.0415,
+    "Kargabarun": -0.0546,
+    "Estartit": -0.0469
+   },
+   "eroare_oriz_m_liniar": 4.87,
+   "eroare_oriz_m_neliniar": 4.87
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.1859,
+    "Lampedusa": -0.1813,
+    "Kargabarun": -0.2395,
+    "Estartit": -0.205
+   },
+   "eroare_oriz_m_liniar": 21.66,
+   "eroare_oriz_m_neliniar": 21.66
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3836,
+    "Lampedusa": -0.3741,
+    "Kargabarun": -0.495,
+    "Estartit": -0.4236
+   },
+   "eroare_oriz_m_liniar": 45.09,
+   "eroare_oriz_m_neliniar": 45.09
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0596,
+    "Lampedusa": -0.0588,
+    "Kargabarun": -0.0572,
+    "Estartit": -0.0492
+   },
+   "eroare_oriz_m_liniar": 5.08,
+   "eroare_oriz_m_neliniar": 5.08
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2618,
+    "Lampedusa": -0.2583,
+    "Kargabarun": -0.2508,
+    "Estartit": -0.2153
+   },
+   "eroare_oriz_m_liniar": 22.71,
+   "eroare_oriz_m_neliniar": 22.71
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5421,
+    "Lampedusa": -0.5347,
+    "Kargabarun": -0.5186,
+    "Estartit": -0.4449
+   },
+   "eroare_oriz_m_liniar": 47.43,
+   "eroare_oriz_m_neliniar": 47.43
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0426,
+    "Lampedusa": -0.0415,
+    "Kargabarun": -0.0497,
+    "Estartit": -0.046
+   },
+   "eroare_oriz_m_liniar": 3.34,
+   "eroare_oriz_m_neliniar": 3.34
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.1859,
+    "Lampedusa": -0.1813,
+    "Kargabarun": -0.2175,
+    "Estartit": -0.201
+   },
+   "eroare_oriz_m_liniar": 14.84,
+   "eroare_oriz_m_neliniar": 14.84
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 2,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3836,
+    "Lampedusa": -0.3741,
+    "Kargabarun": -0.4491,
+    "Estartit": -0.4152
+   },
+   "eroare_oriz_m_liniar": 30.87,
+   "eroare_oriz_m_neliniar": 30.87
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0688,
+    "Lampedusa": -0.0684,
+    "Kargabarun": -0.0684,
+    "Estartit": -0.0652
+   },
+   "eroare_oriz_m_liniar": 1.64,
+   "eroare_oriz_m_neliniar": 1.64
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3027,
+    "Lampedusa": -0.3013,
+    "Kargabarun": -0.301,
+    "Estartit": -0.287
+   },
+   "eroare_oriz_m_liniar": 7.33,
+   "eroare_oriz_m_neliniar": 7.33
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6274,
+    "Lampedusa": -0.6245,
+    "Kargabarun": -0.6234,
+    "Estartit": -0.5945
+   },
+   "eroare_oriz_m_liniar": 15.36,
+   "eroare_oriz_m_neliniar": 15.36
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0586,
+    "Lampedusa": -0.0579,
+    "Kargabarun": -0.0609,
+    "Estartit": -0.0555
+   },
+   "eroare_oriz_m_liniar": 1.14,
+   "eroare_oriz_m_neliniar": 1.15
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2572,
+    "Lampedusa": -0.2541,
+    "Kargabarun": -0.2675,
+    "Estartit": -0.2436
+   },
+   "eroare_oriz_m_liniar": 5.09,
+   "eroare_oriz_m_neliniar": 5.09
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5324,
+    "Lampedusa": -0.5259,
+    "Kargabarun": -0.5535,
+    "Estartit": -0.504
+   },
+   "eroare_oriz_m_liniar": 10.61,
+   "eroare_oriz_m_neliniar": 10.61
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0688,
+    "Lampedusa": -0.0684,
+    "Kargabarun": -0.0678,
+    "Estartit": -0.0646
+   },
+   "eroare_oriz_m_liniar": 2.04,
+   "eroare_oriz_m_neliniar": 2.04
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3027,
+    "Lampedusa": -0.3013,
+    "Kargabarun": -0.2981,
+    "Estartit": -0.2841
+   },
+   "eroare_oriz_m_liniar": 9.11,
+   "eroare_oriz_m_neliniar": 9.11
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.6274,
+    "Lampedusa": -0.6245,
+    "Kargabarun": -0.6174,
+    "Estartit": -0.5885
+   },
+   "eroare_oriz_m_liniar": 19.07,
+   "eroare_oriz_m_neliniar": 19.07
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0586,
+    "Lampedusa": -0.0579,
+    "Kargabarun": -0.0589,
+    "Estartit": -0.0545
+   },
+   "eroare_oriz_m_liniar": 1.71,
+   "eroare_oriz_m_neliniar": 1.71
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2572,
+    "Lampedusa": -0.2541,
+    "Kargabarun": -0.2586,
+    "Estartit": -0.239
+   },
+   "eroare_oriz_m_liniar": 7.63,
+   "eroare_oriz_m_neliniar": 7.63
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 5,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5324,
+    "Lampedusa": -0.5259,
+    "Kargabarun": -0.5348,
+    "Estartit": -0.4945
+   },
+   "eroare_oriz_m_liniar": 15.95,
+   "eroare_oriz_m_neliniar": 15.94
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0627,
+    "Lampedusa": -0.0699,
+    "Kargabarun": -0.0461,
+    "Estartit": -0.0675
+   },
+   "eroare_oriz_m_liniar": 5.06,
+   "eroare_oriz_m_neliniar": 5.06
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2755,
+    "Lampedusa": -0.3078,
+    "Kargabarun": -0.2013,
+    "Estartit": -0.297
+   },
+   "eroare_oriz_m_liniar": 22.63,
+   "eroare_oriz_m_neliniar": 22.63
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5705,
+    "Lampedusa": -0.6379,
+    "Kargabarun": -0.4153,
+    "Estartit": -0.6155
+   },
+   "eroare_oriz_m_liniar": 47.35,
+   "eroare_oriz_m_neliniar": 47.35
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0629,
+    "Lampedusa": -0.0651,
+    "Kargabarun": -0.0574,
+    "Estartit": -0.0624
+   },
+   "eroare_oriz_m_liniar": 2.2,
+   "eroare_oriz_m_neliniar": 2.2
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2766,
+    "Lampedusa": -0.2864,
+    "Kargabarun": -0.2517,
+    "Estartit": -0.2743
+   },
+   "eroare_oriz_m_liniar": 9.89,
+   "eroare_oriz_m_neliniar": 9.89
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.573,
+    "Lampedusa": -0.5932,
+    "Kargabarun": -0.5205,
+    "Estartit": -0.5681
+   },
+   "eroare_oriz_m_liniar": 20.75,
+   "eroare_oriz_m_neliniar": 20.75
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0625,
+    "Lampedusa": -0.0702,
+    "Kargabarun": -0.0458,
+    "Estartit": -0.067
+   },
+   "eroare_oriz_m_liniar": 5.27,
+   "eroare_oriz_m_neliniar": 5.27
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2747,
+    "Lampedusa": -0.3092,
+    "Kargabarun": -0.1999,
+    "Estartit": -0.2949
+   },
+   "eroare_oriz_m_liniar": 23.56,
+   "eroare_oriz_m_neliniar": 23.55
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.569,
+    "Lampedusa": -0.6409,
+    "Kargabarun": -0.4123,
+    "Estartit": -0.611
+   },
+   "eroare_oriz_m_liniar": 49.28,
+   "eroare_oriz_m_neliniar": 49.28
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0629,
+    "Lampedusa": -0.0652,
+    "Kargabarun": -0.0563,
+    "Estartit": -0.0617
+   },
+   "eroare_oriz_m_liniar": 2.77,
+   "eroare_oriz_m_neliniar": 2.77
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2764,
+    "Lampedusa": -0.287,
+    "Kargabarun": -0.2469,
+    "Estartit": -0.271
+   },
+   "eroare_oriz_m_liniar": 12.4,
+   "eroare_oriz_m_neliniar": 12.4
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 10,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5725,
+    "Lampedusa": -0.5947,
+    "Kargabarun": -0.5105,
+    "Estartit": -0.5612
+   },
+   "eroare_oriz_m_liniar": 25.98,
+   "eroare_oriz_m_neliniar": 25.98
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.04,
+    "Lampedusa": -0.0449,
+    "Kargabarun": -0.0339,
+    "Estartit": -0.0459
+   },
+   "eroare_oriz_m_liniar": 2.08,
+   "eroare_oriz_m_neliniar": 2.08
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.1744,
+    "Lampedusa": -0.1963,
+    "Kargabarun": -0.1471,
+    "Estartit": -0.2008
+   },
+   "eroare_oriz_m_liniar": 9.34,
+   "eroare_oriz_m_neliniar": 9.34
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3593,
+    "Lampedusa": -0.4051,
+    "Kargabarun": -0.3022,
+    "Estartit": -0.4147
+   },
+   "eroare_oriz_m_liniar": 19.58,
+   "eroare_oriz_m_neliniar": 19.58
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0554,
+    "Lampedusa": -0.0597,
+    "Kargabarun": -0.0473,
+    "Estartit": -0.058
+   },
+   "eroare_oriz_m_liniar": 2.59,
+   "eroare_oriz_m_neliniar": 2.59
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2433,
+    "Lampedusa": -0.2621,
+    "Kargabarun": -0.2068,
+    "Estartit": -0.2546
+   },
+   "eroare_oriz_m_liniar": 11.63,
+   "eroare_oriz_m_neliniar": 11.63
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5032,
+    "Lampedusa": -0.5427,
+    "Kargabarun": -0.4268,
+    "Estartit": -0.527
+   },
+   "eroare_oriz_m_liniar": 24.37,
+   "eroare_oriz_m_neliniar": 24.38
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0399,
+    "Lampedusa": -0.045,
+    "Kargabarun": -0.0338,
+    "Estartit": -0.0456
+   },
+   "eroare_oriz_m_liniar": 2.07,
+   "eroare_oriz_m_neliniar": 2.07
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.1739,
+    "Lampedusa": -0.197,
+    "Kargabarun": -0.1464,
+    "Estartit": -0.1993
+   },
+   "eroare_oriz_m_liniar": 9.31,
+   "eroare_oriz_m_neliniar": 9.31
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3583,
+    "Lampedusa": -0.4066,
+    "Kargabarun": -0.3007,
+    "Estartit": -0.4117
+   },
+   "eroare_oriz_m_liniar": 19.51,
+   "eroare_oriz_m_neliniar": 19.51
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0553,
+    "Lampedusa": -0.0599,
+    "Kargabarun": -0.0468,
+    "Estartit": -0.0575
+   },
+   "eroare_oriz_m_liniar": 2.87,
+   "eroare_oriz_m_neliniar": 2.87
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2429,
+    "Lampedusa": -0.263,
+    "Kargabarun": -0.2044,
+    "Estartit": -0.2523
+   },
+   "eroare_oriz_m_liniar": 12.87,
+   "eroare_oriz_m_neliniar": 12.87
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 20,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5025,
+    "Lampedusa": -0.5445,
+    "Kargabarun": -0.4217,
+    "Estartit": -0.5222
+   },
+   "eroare_oriz_m_liniar": 26.95,
+   "eroare_oriz_m_neliniar": 26.95
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0344,
+    "Lampedusa": -0.0383,
+    "Kargabarun": -0.0297,
+    "Estartit": -0.0494
+   },
+   "eroare_oriz_m_liniar": 5.66,
+   "eroare_oriz_m_neliniar": 5.66
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.1497,
+    "Lampedusa": -0.1672,
+    "Kargabarun": -0.1283,
+    "Estartit": -0.2166
+   },
+   "eroare_oriz_m_liniar": 25.16,
+   "eroare_oriz_m_neliniar": 25.16
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3076,
+    "Lampedusa": -0.3442,
+    "Kargabarun": -0.2628,
+    "Estartit": -0.4477
+   },
+   "eroare_oriz_m_liniar": 52.69,
+   "eroare_oriz_m_neliniar": 52.7
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0514,
+    "Lampedusa": -0.0557,
+    "Kargabarun": -0.0435,
+    "Estartit": -0.0566
+   },
+   "eroare_oriz_m_liniar": 2.35,
+   "eroare_oriz_m_neliniar": 2.36
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2251,
+    "Lampedusa": -0.2446,
+    "Kargabarun": -0.1897,
+    "Estartit": -0.2486
+   },
+   "eroare_oriz_m_liniar": 10.56,
+   "eroare_oriz_m_neliniar": 10.56
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "biliniar",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.4654,
+    "Lampedusa": -0.506,
+    "Kargabarun": -0.391,
+    "Estartit": -0.5144
+   },
+   "eroare_oriz_m_liniar": 22.14,
+   "eroare_oriz_m_neliniar": 22.14
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0343,
+    "Lampedusa": -0.0385,
+    "Kargabarun": -0.0296,
+    "Estartit": -0.0491
+   },
+   "eroare_oriz_m_liniar": 5.47,
+   "eroare_oriz_m_neliniar": 5.47
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.1493,
+    "Lampedusa": -0.1678,
+    "Kargabarun": -0.1278,
+    "Estartit": -0.2149
+   },
+   "eroare_oriz_m_liniar": 24.32,
+   "eroare_oriz_m_neliniar": 24.32
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "uniform",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.3068,
+    "Lampedusa": -0.3454,
+    "Kargabarun": -0.2617,
+    "Estartit": -0.4441
+   },
+   "eroare_oriz_m_liniar": 50.94,
+   "eroare_oriz_m_neliniar": 50.94
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 120.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.0513,
+    "Lampedusa": -0.0559,
+    "Kargabarun": -0.043,
+    "Estartit": -0.0561
+   },
+   "eroare_oriz_m_liniar": 2.45,
+   "eroare_oriz_m_neliniar": 2.45
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 500.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2248,
+    "Lampedusa": -0.2454,
+    "Kargabarun": -0.1878,
+    "Estartit": -0.2464
+   },
+   "eroare_oriz_m_liniar": 11.01,
+   "eroare_oriz_m_neliniar": 11.01
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "raza_km": 25,
+   "dem": "apropiat",
+   "ponderare": "aproape",
+   "h_m": 1000.0,
+   "dtau_us_statii": {
+    "Sellia Marina": -0.4646,
+    "Lampedusa": -0.5077,
+    "Kargabarun": -0.387,
+    "Estartit": -0.5099
+   },
+   "eroare_oriz_m_liniar": 23.07,
+   "eroare_oriz_m_neliniar": 23.06
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "descriere": "Fostul lant Loran-C Mediterranean Sea (GRI 7990), inchis 1994-1995. Folosit doar ca GEOMETRIE ipotetica (reactivare ipotetica), nu ca sistem existent.",
+ "verificat": "27.12.2026",
+ "statii": [
+  {"nume": "Sellia Marina", "tara": "Italia", "rol": "M", "lat": 38.872392, "lon": 16.718322,
+   "coord_text": "38 52 20.610 N, 16 43 05.960 E", "datum": "nedeclarat",
+   "surse": ["https://www.slideshare.net/slideshow/loran-c-enav/38665335 (tabel; aceeasi copie si pe Scribd)"],
+   "nota": "o singura sursa [de verificat]"},
+  {"nume": "Lampedusa", "tara": "Italia", "rol": "X", "lat": 35.5225, "lon": 12.525278,
+   "coord_text": "35 31 21 N, 12 31 31 E", "datum": "nedeclarat",
+   "surse": ["https://en.wikipedia.org/wiki/LORAN-C_transmitter_Lampedusa",
+             "https://www.slideshare.net/slideshow/loran-c-enav/38665335 (35 31 20.88 N, 12 31 29.96 E)"]},
+  {"nume": "Kargabarun", "tara": "Turcia", "rol": "Y", "lat": 40.972518, "lon": 27.867243,
+   "coord_text": "040 58 21.066 N, 027 52 02.074 E", "datum": "WGS-84",
+   "surse": ["https://loran-history.info/kargabarun/kargabarun.htm (WGS-84; WGS-72 = 40 58 20.950 N 27 52 01.520 E)",
+             "https://en.wikipedia.org/wiki/Kargaburun_Loran-C_transmitter (40.97250 N, 27.86722 E)"]},
+  {"nume": "Estartit", "tara": "Spania", "rol": "Z", "lat": 42.0603, "lon": 3.2044,
+   "coord_text": "42 03 37 N, 3 12 16 E", "datum": "nedeclarat",
+   "surse": ["https://en.wikipedia.org/wiki/Estartit_Loran-C_transmitter",
+             "https://www.slideshare.net/slideshow/loran-c-enav/38665335 (42 03 36.49 N, 3 12 15.90 E)"]}
+ ]
+}

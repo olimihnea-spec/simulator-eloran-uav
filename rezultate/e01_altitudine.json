@@ -1,0 +1,165 @@
+{
+ "metoda": "acelasi punct, altitudine variabila; ASF necalibrat 0.3 us; zgomot 50 ns; MC 500",
+ "rezultate": [
+  {
+   "punct": "punct_masina",
+   "varianta_asf": "baza",
+   "teren_m": 1000.7,
+   "peste_teren_m": 1.5,
+   "asf_mediu_us": 1.0403,
+   "eroare_fara_zgomot_m": 86.82,
+   "mediana_m": 87.04,
+   "p95_m": 103.52
+  },
+  {
+   "punct": "punct_masina",
+   "varianta_asf": "baza",
+   "teren_m": 1000.7,
+   "peste_teren_m": 120.0,
+   "asf_mediu_us": 1.0181,
+   "eroare_fara_zgomot_m": 84.97,
+   "mediana_m": 85.2,
+   "p95_m": 101.67
+  },
+  {
+   "punct": "punct_masina",
+   "varianta_asf": "baza",
+   "teren_m": 1000.7,
+   "peste_teren_m": 500.0,
+   "asf_mediu_us": 0.947,
+   "eroare_fara_zgomot_m": 79.04,
+   "mediana_m": 79.39,
+   "p95_m": 95.76
+  },
+  {
+   "punct": "punct_masina",
+   "varianta_asf": "baza",
+   "teren_m": 1000.7,
+   "peste_teren_m": 1000.0,
+   "asf_mediu_us": 0.8533,
+   "eroare_fara_zgomot_m": 71.24,
+   "mediana_m": 71.72,
+   "p95_m": 88.08
+  },
+  {
+   "punct": "punct_papusa",
+   "varianta_asf": "baza",
+   "teren_m": 2130.1,
+   "peste_teren_m": 1.5,
+   "asf_mediu_us": 1.0552,
+   "eroare_fara_zgomot_m": 48.26,
+   "mediana_m": 49.74,
+   "p95_m": 66.31
+  },
+  {
+   "punct": "punct_papusa",
+   "varianta_asf": "baza",
+   "teren_m": 2130.1,
+   "peste_teren_m": 120.0,
+   "asf_mediu_us": 1.0326,
+   "eroare_fara_zgomot_m": 47.24,
+   "mediana_m": 48.73,
+   "p95_m": 65.29
+  },
+  {
+   "punct": "punct_papusa",
+   "varianta_asf": "baza",
+   "teren_m": 2130.1,
+   "peste_teren_m": 500.0,
+   "asf_mediu_us": 0.9604,
+   "eroare_fara_zgomot_m": 43.96,
+   "mediana_m": 45.48,
+   "p95_m": 62.04
+  },
+  {
+   "punct": "punct_papusa",
+   "varianta_asf": "baza",
+   "teren_m": 2130.1,
+   "peste_teren_m": 1000.0,
+   "asf_mediu_us": 0.8655,
+   "eroare_fara_zgomot_m": 39.64,
+   "mediana_m": 41.39,
+   "p95_m": 57.87
+  },
+  {
+   "punct": "punct_masina",
+   "varianta_asf": "fara_decuplare",
+   "teren_m": 1000.7,
+   "peste_teren_m": 1.5,
+   "asf_mediu_us": 1.0406,
+   "eroare_fara_zgomot_m": 86.84,
+   "mediana_m": 87.06,
+   "p95_m": 103.54
+  },
+  {
+   "punct": "punct_masina",
+   "varianta_asf": "fara_decuplare",
+   "teren_m": 1000.7,
+   "peste_teren_m": 120.0,
+   "asf_mediu_us": 1.0406,
+   "eroare_fara_zgomot_m": 86.84,
+   "mediana_m": 87.06,
+   "p95_m": 103.55
+  },
+  {
+   "punct": "punct_masina",
+   "varianta_asf": "fara_decuplare",
+   "teren_m": 1000.7,
+   "peste_teren_m": 500.0,
+   "asf_mediu_us": 1.0406,
+   "eroare_fara_zgomot_m": 86.86,
+   "mediana_m": 87.07,
+   "p95_m": 103.56
+  },
+  {
+   "punct": "punct_masina",
+   "varianta_asf": "fara_decuplare",
+   "teren_m": 1000.7,
+   "peste_teren_m": 1000.0,
+   "asf_mediu_us": 1.0406,
+   "eroare_fara_zgomot_m": 86.89,
+   "mediana_m": 87.11,
+   "p95_m": 103.6
+  },
+  {
+   "punct": "punct_papusa",
+   "varianta_asf": "fara_decuplare",
+   "teren_m": 2130.1,
+   "peste_teren_m": 1.5,
+   "asf_mediu_us": 1.0554,
+   "eroare_fara_zgomot_m": 48.28,
+   "mediana_m": 49.76,
+   "p95_m": 66.32
+  },
+  {
+   "punct": "punct_papusa",
+   "varianta_asf": "fara_decuplare",
+   "teren_m": 2130.1,
+   "peste_teren_m": 120.0,
+   "asf_mediu_us": 1.0554,
+   "eroare_fara_zgomot_m": 48.28,
+   "mediana_m": 49.76,
+   "p95_m": 66.33
+  },
+  {
+   "punct": "punct_papusa",
+   "varianta_asf": "fara_decuplare",
+   "teren_m": 2130.1,
+   "peste_teren_m": 500.0,
+   "asf_mediu_us": 1.0554,
+   "eroare_fara_zgomot_m": 48.31,
+   "mediana_m": 49.79,
+   "p95_m": 66.36
+  },
+  {
+   "punct": "punct_papusa",
+   "varianta_asf": "fara_decuplare",
+   "teren_m": 2130.1,
+   "peste_teren_m": 1000.0,
+   "asf_mediu_us": 1.0554,
+   "eroare_fara_zgomot_m": 48.35,
+   "mediana_m": 49.83,
+   "p95_m": 66.42
+  }
+ ]
+}
