@@ -1,6 +1,6 @@
 """incarca.py - citeste rezultatele precalculate (JSON) pentru aplicatie.
 
-Ce face : intoarce tabele pandas din rezultate/e02, e05, e06 si statiile.
+Ce face : intoarce tabele pandas din rezultate/e02, e05, e06, e08, e10 si statiile.
 Citeste : ../rezultate/*.json, ../date/statii_lant_7990_mediterana.json
 Scrie   : nimic.
 Apelat de: app.py
@@ -39,3 +39,13 @@ def raza_dem():
 
 def statii():
     return _json(DATE / "statii_lant_7990_mediterana.json")
+
+
+def dem_3d():
+    """Grila de relief simplificata (e10)."""
+    return _json(REZ / "e10_dem_papusa_3d.json")
+
+
+def pondere():
+    """Eroarea cu ponderea radiala (e08)."""
+    return _json(REZ / "e08_pondere_radiala.json")

@@ -1,0 +1,126 @@
+{
+ "metoda": "pondere radiala din e07; disc <1 km comun; inele 1-35 km pe profilul spre statie",
+ "noduri_km": [
+  0,
+  1,
+  2,
+  5,
+  10,
+  20,
+  35
+ ],
+ "fractii": {
+  "500": [
+   0.0,
+   0.889,
+   0.94,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "1000": [
+   0.0,
+   0.528,
+   0.635,
+   0.769,
+   0.839,
+   0.885,
+   0.917
+  ]
+ },
+ "rezultate": [
+  {
+   "receptor": "Papusa",
+   "h_m": 500.0,
+   "sol_disc_1km": {
+    "0.0001": 1.0,
+    "0.001": 0.0,
+    "0.003": 0.0
+   },
+   "dtau_us_statii": {
+    "Sellia Marina": -0.329,
+    "Lampedusa": -0.3289,
+    "Kargabarun": -0.3297,
+    "Estartit": -0.33
+   },
+   "eroare_oriz_m_liniar": 0.64,
+   "eroare_oriz_m_neliniar": 0.64,
+   "est_m": 0.22,
+   "nord_m": 0.61,
+   "lat": 45.32484,
+   "lon": 23.68621,
+   "e06_r25_uniform_m": 35.41,
+   "e06_r25_aproape_m": 15.71
+  },
+  {
+   "receptor": "Papusa",
+   "h_m": 1000.0,
+   "sol_disc_1km": {
+    "0.0001": 1.0,
+    "0.001": 0.0,
+    "0.003": 0.0
+   },
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5952,
+    "Lampedusa": -0.604,
+    "Kargabarun": -0.6013,
+    "Estartit": -0.6713
+   },
+   "eroare_oriz_m_liniar": 34.84,
+   "eroare_oriz_m_neliniar": 34.84,
+   "est_m": 2.36,
+   "nord_m": 34.76,
+   "lat": 45.32484,
+   "lon": 23.68621,
+   "e06_r25_uniform_m": 73.88,
+   "e06_r25_aproape_m": 32.74
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "h_m": 500.0,
+   "sol_disc_1km": {
+    "0.0001": 0.711,
+    "0.001": 0.289,
+    "0.003": 0.0
+   },
+   "dtau_us_statii": {
+    "Sellia Marina": -0.2691,
+    "Lampedusa": -0.2692,
+    "Kargabarun": -0.2689,
+    "Estartit": -0.2652
+   },
+   "eroare_oriz_m_liniar": 1.95,
+   "eroare_oriz_m_neliniar": 1.95,
+   "est_m": -0.17,
+   "nord_m": -1.94,
+   "lat": 45.28,
+   "lon": 23.62,
+   "e06_r25_uniform_m": 25.16,
+   "e06_r25_aproape_m": 10.56
+  },
+  {
+   "receptor": "punct_masina_v02",
+   "h_m": 1000.0,
+   "sol_disc_1km": {
+    "0.0001": 0.711,
+    "0.001": 0.289,
+    "0.003": 0.0
+   },
+   "dtau_us_statii": {
+    "Sellia Marina": -0.5054,
+    "Lampedusa": -0.5165,
+    "Kargabarun": -0.4856,
+    "Estartit": -0.5457
+   },
+   "eroare_oriz_m_liniar": 14.75,
+   "eroare_oriz_m_neliniar": 14.75,
+   "est_m": -5.22,
+   "nord_m": 13.8,
+   "lat": 45.28,
+   "lon": 23.62,
+   "e06_r25_uniform_m": 52.7,
+   "e06_r25_aproape_m": 22.14
+  }
+ ]
+}

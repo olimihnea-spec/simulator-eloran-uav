@@ -1,6 +1,6 @@
 """app.py - Simulator eLoran pentru drone: efectul altitudinii asupra undei de sol.
 
-Ce face : orchestreaza 9 file (despre, calculator, sol omogen, lant 7990, DEM Parang,
+Ce face : orchestreaza 10 file (vedere 3D, despre, calculator, sol omogen, lant 7990, DEM Parang,
           cercetare si drepturi, legislatie, bibliografie, GDPR).
 Citeste : prin incarca.py (JSON precalculate) si fizica.py (formula DeMinco).
 Scrie   : nimic.
@@ -18,6 +18,7 @@ from pathlib import Path
 
 import incarca
 import texte
+import vedere3d
 from fizica import dtau_deminco_us
 
 C_M_US = 299.792458  # metri pe microsecunda
@@ -33,11 +34,15 @@ with st.sidebar:
     st.markdown(texte.AUTOR)
     st.caption("© 2026 Oliviu-Mihnea Gămulescu. Conținut științific: toate drepturile rezervate. Cod: MIT.")
 
-file = st.tabs(["Despre", "Calculator", "Sol omogen", "Lantul 7990 (ipotetic)", "Relief Parang",
+file = st.tabs(["Vedere 3D", "Despre", "Calculator", "Sol omogen", "Lantul 7990 (ipotetic)", "Relief Parang",
                 "Cercetarea și drepturile", "Legislație", "Bibliografie", "Confidențialitate (GDPR)"])
 
-# ---------------------------------------------------------------- Despre
+# ---------------------------------------------------------------- Vedere 3D
 with file[0]:
+    vedere3d.afiseaza()
+
+# ---------------------------------------------------------------- Despre
+with file[1]:
     st.markdown(
         """
 **Intrebarea:** cu cat se schimba intarzierea semnalului eLoran (100 kHz) cand receptorul
@@ -55,7 +60,7 @@ factorul de inaltime cu solul de sub receptor (procedura DeMinco 1986).
     )
 
 # ---------------------------------------------------------------- Calculator
-with file[1]:
+with file[2]:
     st.subheader("Factorul de inaltime (formula DeMinco), calculat in direct")
     c1, c2, c3 = st.columns(3)
     sigma_ms = c1.select_slider("Conductivitate sol (mS/m)", [0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0], value=0.3)
@@ -80,7 +85,7 @@ with file[1]:
     st.caption("Diferenta DeMinco - LFMF: 1-10 % (nota pasului 11). La sol foarte slab conductor conteaza si permitivitatea.")
 
 # ---------------------------------------------------------------- Sol omogen
-with file[2]:
+with file[3]:
     st.subheader("Sol omogen: GRWAVE si LFMF (precalculat)")
     df = incarca.omogen()
     d = st.select_slider("Distanta pana la statie (km)", sorted(df.d_km.unique()), value=500)
@@ -95,7 +100,7 @@ with file[2]:
                  hide_index=True, width="stretch")
 
 # ---------------------------------------------------------------- Lant 7990
-with file[3]:
+with file[4]:
     st.subheader("Eroarea de pozitie cu geometria fostului lant 7990 (ipotetic)")
     meta, df = incarca.pozitie_lant()
     st_ = incarca.statii()["statii"]
@@ -117,7 +122,7 @@ with file[3]:
     st.caption("Cand solul e acelasi spre toate statiile, efectul e comun si il preia ceasul receptorului.")
 
 # ---------------------------------------------------------------- DEM Parang
-with file[4]:
+with file[5]:
     st.subheader("Relief real (Copernicus DEM) si raza pe care conteaza solul")
     meta, df = incarca.raza_dem()
     st.write(meta["regula_sol"])
@@ -135,12 +140,12 @@ with file[4]:
                "eroarea este ~1 m la 500 m si ~35 m la 1000 m.")
 
 # ---------------------------------------------------------------- texte statice
-with file[5]:
+with file[6]:
     st.markdown(texte.CERCETARE)
     st.markdown(texte.DREPTURI)
-with file[6]:
-    st.markdown(texte.LEGISLATIE)
 with file[7]:
-    st.markdown(texte.BIBLIOGRAFIE)
+    st.markdown(texte.LEGISLATIE)
 with file[8]:
+    st.markdown(texte.BIBLIOGRAFIE)
+with file[9]:
     st.markdown(texte.GDPR)
