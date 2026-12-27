@@ -86,6 +86,13 @@ LEGISLATIE = """
 
 *This application is a teaching and research tool. It is not an operational navigation tool
 and does not replace approved flight procedures.*
+
+**Disclaimer.** The application and its results are provided “as is”, for teaching and research only,
+without any warranty of accuracy, completeness or fitness for a particular purpose. They are model results,
+not measurements, and must not be used to plan, conduct or certify flights or navigation. The author and
+“Constantin Brâncuși” University of Târgu Jiu accept no liability for any use of the application or its results.
+The application is independent and is not affiliated with, endorsed by or operated on behalf of any space agency,
+navigation-service provider or data provider named in it; their names appear only to credit sources.
 """
 
 BIBLIOGRAFIE = """
