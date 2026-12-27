@@ -1,0 +1,215 @@
+{
+ "limite": "modelul contine doar efectul de inaltime; ASF-ul de la sol si variatiile lui in timp (pe care le corecteaza\n          de fapt eLoran diferential) nu sunt modelate. Cazul A rezulta prin constructie (referinta la h0 = efect 0).",
+ "rezultate": {
+  "Papusa_500": {
+   "fara_corectie_m": 0.0,
+   "A_referinta_sol_masina_m": 0.0,
+   "B_referinta_aceeasi_h_m": {
+    "0": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "1": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "2": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "5": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "10": {
+     "mediu": 1.54,
+     "maxim": 6.16
+    },
+    "20": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    }
+   },
+   "C_referinta_acelasi_loc_alta_h_m": {
+    "500": 0.0,
+    "750": 11.36,
+    "1000": 30.94
+   }
+  },
+  "Papusa_750": {
+   "fara_corectie_m": 11.36,
+   "A_referinta_sol_masina_m": 11.36,
+   "B_referinta_aceeasi_h_m": {
+    "0": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "1": {
+     "mediu": 1.23,
+     "maxim": 1.98
+    },
+    "2": {
+     "mediu": 2.22,
+     "maxim": 3.26
+    },
+    "5": {
+     "mediu": 3.73,
+     "maxim": 6.39
+    },
+    "10": {
+     "mediu": 10.96,
+     "maxim": 28.14
+    },
+    "20": {
+     "mediu": 7.7,
+     "maxim": 15.79
+    }
+   },
+   "C_referinta_acelasi_loc_alta_h_m": {
+    "500": 11.36,
+    "750": 0.0,
+    "1000": 19.57
+   }
+  },
+  "Papusa_1000": {
+   "fara_corectie_m": 30.94,
+   "A_referinta_sol_masina_m": 30.94,
+   "B_referinta_aceeasi_h_m": {
+    "0": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "1": {
+     "mediu": 3.35,
+     "maxim": 5.39
+    },
+    "2": {
+     "mediu": 6.06,
+     "maxim": 8.89
+    },
+    "5": {
+     "mediu": 10.16,
+     "maxim": 17.39
+    },
+    "10": {
+     "mediu": 26.58,
+     "maxim": 63.67
+    },
+    "20": {
+     "mediu": 20.97,
+     "maxim": 42.95
+    }
+   },
+   "C_referinta_acelasi_loc_alta_h_m": {
+    "500": 30.94,
+    "750": 19.57,
+    "1000": 0.0
+   }
+  },
+  "masina_500": {
+   "fara_corectie_m": 0.0,
+   "A_referinta_sol_masina_m": 0.0,
+   "B_referinta_aceeasi_h_m": {
+    "0": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "1": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "2": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "5": {
+     "mediu": 1.01,
+     "maxim": 4.05
+    },
+    "10": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "20": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    }
+   },
+   "C_referinta_acelasi_loc_alta_h_m": {
+    "500": 0.0,
+    "750": 14.09,
+    "1000": 38.37
+   }
+  },
+  "masina_750": {
+   "fara_corectie_m": 14.09,
+   "A_referinta_sol_masina_m": 14.09,
+   "B_referinta_aceeasi_h_m": {
+    "0": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "1": {
+     "mediu": 0.82,
+     "maxim": 1.22
+    },
+    "2": {
+     "mediu": 1.85,
+     "maxim": 2.87
+    },
+    "5": {
+     "mediu": 5.62,
+     "maxim": 16.1
+    },
+    "10": {
+     "mediu": 6.69,
+     "maxim": 13.15
+    },
+    "20": {
+     "mediu": 10.8,
+     "maxim": 18.58
+    }
+   },
+   "C_referinta_acelasi_loc_alta_h_m": {
+    "500": 14.09,
+    "750": 0.0,
+    "1000": 24.27
+   }
+  },
+  "masina_1000": {
+   "fara_corectie_m": 38.37,
+   "A_referinta_sol_masina_m": 38.37,
+   "B_referinta_aceeasi_h_m": {
+    "0": {
+     "mediu": 0.0,
+     "maxim": 0.0
+    },
+    "1": {
+     "mediu": 2.23,
+     "maxim": 3.33
+    },
+    "2": {
+     "mediu": 5.05,
+     "maxim": 7.82
+    },
+    "5": {
+     "mediu": 13.49,
+     "maxim": 36.56
+    },
+    "10": {
+     "mediu": 18.21,
+     "maxim": 35.76
+    },
+    "20": {
+     "mediu": 29.36,
+     "maxim": 50.54
+    }
+   },
+   "C_referinta_acelasi_loc_alta_h_m": {
+    "500": 38.37,
+    "750": 24.27,
+    "1000": 0.0
+   }
+  }
+ }
+}

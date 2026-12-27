@@ -83,3 +83,13 @@ def ai_raport_en():
     """Automatic daily report, English summary (ai_s05_raport)."""
     p = REZ / "ai" / "raport_zilnic_en.md"
     return p.read_text(encoding="utf-8") if p.exists() else ""
+
+
+def sezon():
+    """Pasul 19: iarna fata de vara (s01_sezon_iarna_vara)."""
+    return _json(REZ / "s01_sezon_iarna_vara.json")
+
+
+def diferential():
+    """Pasul 20: eLoran diferential (s02_eloran_diferential)."""
+    return _json(REZ / "s02_eloran_diferential.json")

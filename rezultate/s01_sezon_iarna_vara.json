@@ -1,0 +1,619 @@
+{
+ "parametri": "valori tipice, NEVERIFICATE inca pe surse [de verificat]: zapada uscata sigma 1e-6 S/m, eps 1,5;\n          sol inghetat: sigma / 20 (extrem / 100), eps 5; vara uscata: primii 3 m sigma / 3, eps 8.\n          Permafrost: 50 kOhm m (Popescu et al. 2015: 20-175 kOhm m), 15 m, doar pe roca cristalina = limita superioara.",
+ "clase_sigma_S_m": [
+  0.0001,
+  0.001,
+  0.003
+ ],
+ "eps": 15.0,
+ "rezultate": [
+  {
+   "scenariu": "vara (referinta)",
+   "delta_clase": [
+    [
+     0.18609,
+     0.08329
+    ],
+    [
+     0.05492,
+     0.05025
+    ],
+    [
+     0.03089,
+     0.02999
+    ]
+   ],
+   "h": {
+    "500": {
+     "efect_clase_us": [
+      -0.3341,
+      -0.0963,
+      -0.053
+     ],
+     "Papusa": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3341
+     },
+     "masina": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3341
+     }
+    },
+    "750": {
+     "efect_clase_us": [
+      -0.5158,
+      -0.1485,
+      -0.0809
+     ],
+     "Papusa": {
+      "eroare_m": 11.36,
+      "est_m": -0.25,
+      "nord_m": 11.36,
+      "termen_comun_ceas_us": -0.5185
+     },
+     "masina": {
+      "eroare_m": 14.09,
+      "est_m": -0.71,
+      "nord_m": 14.08,
+      "termen_comun_ceas_us": -0.5176
+     }
+    },
+    "1000": {
+     "efect_clase_us": [
+      -0.7016,
+      -0.2034,
+      -0.1096
+     ],
+     "Papusa": {
+      "eroare_m": 30.94,
+      "est_m": -0.68,
+      "nord_m": 30.93,
+      "termen_comun_ceas_us": -0.7088
+     },
+     "masina": {
+      "eroare_m": 38.37,
+      "est_m": -1.93,
+      "nord_m": 38.32,
+      "termen_comun_ceas_us": -0.7064
+     }
+    }
+   }
+  },
+  {
+   "scenariu": "vara uscata (3 m, sigma/3)",
+   "delta_clase": [
+    [
+     0.18703,
+     0.08649
+    ],
+    [
+     0.0552,
+     0.05434
+    ],
+    [
+     0.0311,
+     0.03404
+    ]
+   ],
+   "h": {
+    "500": {
+     "efect_clase_us": [
+      -0.3369,
+      -0.0972,
+      -0.0536
+     ],
+     "Papusa": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3369
+     },
+     "masina": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3369
+     }
+    },
+    "750": {
+     "efect_clase_us": [
+      -0.521,
+      -0.1503,
+      -0.082
+     ],
+     "Papusa": {
+      "eroare_m": 11.47,
+      "est_m": -0.25,
+      "nord_m": 11.47,
+      "termen_comun_ceas_us": -0.5237
+     },
+     "masina": {
+      "eroare_m": 14.23,
+      "est_m": -0.72,
+      "nord_m": 14.21,
+      "termen_comun_ceas_us": -0.5228
+     }
+    },
+    "1000": {
+     "efect_clase_us": [
+      -0.7097,
+      -0.2064,
+      -0.1114
+     ],
+     "Papusa": {
+      "eroare_m": 31.27,
+      "est_m": -0.69,
+      "nord_m": 31.26,
+      "termen_comun_ceas_us": -0.717
+     },
+     "masina": {
+      "eroare_m": 38.78,
+      "est_m": -1.96,
+      "nord_m": 38.73,
+      "termen_comun_ceas_us": -0.7145
+     }
+    }
+   }
+  },
+  {
+   "scenariu": "iarna: zapada 1 m",
+   "delta_clase": [
+    [
+     0.18635,
+     0.08391
+    ],
+    [
+     0.0551,
+     0.05097
+    ],
+    [
+     0.03106,
+     0.03071
+    ]
+   ],
+   "h": {
+    "500": {
+     "efect_clase_us": [
+      -0.3348,
+      -0.0967,
+      -0.0534
+     ],
+     "Papusa": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3348
+     },
+     "masina": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": 0.0,
+      "termen_comun_ceas_us": -0.3348
+     }
+    },
+    "750": {
+     "efect_clase_us": [
+      -0.517,
+      -0.1491,
+      -0.0814
+     ],
+     "Papusa": {
+      "eroare_m": 11.38,
+      "est_m": -0.25,
+      "nord_m": 11.38,
+      "termen_comun_ceas_us": -0.5196
+     },
+     "masina": {
+      "eroare_m": 14.12,
+      "est_m": -0.71,
+      "nord_m": 14.1,
+      "termen_comun_ceas_us": -0.5187
+     }
+    },
+    "1000": {
+     "efect_clase_us": [
+      -0.7034,
+      -0.2044,
+      -0.1104
+     ],
+     "Papusa": {
+      "eroare_m": 30.99,
+      "est_m": -0.68,
+      "nord_m": 30.98,
+      "termen_comun_ceas_us": -0.7106
+     },
+     "masina": {
+      "eroare_m": 38.44,
+      "est_m": -1.94,
+      "nord_m": 38.39,
+      "termen_comun_ceas_us": -0.7082
+     }
+    }
+   }
+  },
+  {
+   "scenariu": "iarna: sol inghetat 1 m",
+   "delta_clase": [
+    [
+     0.18644,
+     0.08463
+    ],
+    [
+     0.05515,
+     0.05214
+    ],
+    [
+     0.03099,
+     0.03196
+    ]
+   ],
+   "h": {
+    "500": {
+     "efect_clase_us": [
+      -0.3352,
+      -0.0969,
+      -0.0533
+     ],
+     "Papusa": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3352
+     },
+     "masina": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3352
+     }
+    },
+    "750": {
+     "efect_clase_us": [
+      -0.5179,
+      -0.1496,
+      -0.0814
+     ],
+     "Papusa": {
+      "eroare_m": 11.4,
+      "est_m": -0.25,
+      "nord_m": 11.4,
+      "termen_comun_ceas_us": -0.5205
+     },
+     "masina": {
+      "eroare_m": 14.15,
+      "est_m": -0.71,
+      "nord_m": 14.13,
+      "termen_comun_ceas_us": -0.5196
+     }
+    },
+    "1000": {
+     "efect_clase_us": [
+      -0.7049,
+      -0.2051,
+      -0.1104
+     ],
+     "Papusa": {
+      "eroare_m": 31.06,
+      "est_m": -0.68,
+      "nord_m": 31.06,
+      "termen_comun_ceas_us": -0.7121
+     },
+     "masina": {
+      "eroare_m": 38.53,
+      "est_m": -1.94,
+      "nord_m": 38.48,
+      "termen_comun_ceas_us": -0.7096
+     }
+    }
+   }
+  },
+  {
+   "scenariu": "iarna: zapada 1 m + inghet 1 m",
+   "delta_clase": [
+    [
+     0.1867,
+     0.08525
+    ],
+    [
+     0.05533,
+     0.05285
+    ],
+    [
+     0.03116,
+     0.03268
+    ]
+   ],
+   "h": {
+    "500": {
+     "efect_clase_us": [
+      -0.3359,
+      -0.0973,
+      -0.0536
+     ],
+     "Papusa": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3359
+     },
+     "masina": {
+      "eroare_m": 0.0,
+      "est_m": -0.0,
+      "nord_m": 0.0,
+      "termen_comun_ceas_us": -0.3359
+     }
+    },
+    "750": {
+     "efect_clase_us": [
+      -0.5191,
+      -0.1502,
+      -0.0819
+     ],
+     "Papusa": {
+      "eroare_m": 11.42,
+      "est_m": -0.25,
+      "nord_m": 11.42,
+      "termen_comun_ceas_us": -0.5217
+     },
+     "masina": {
+      "eroare_m": 14.17,
+      "est_m": -0.71,
+      "nord_m": 14.15,
+      "termen_comun_ceas_us": -0.5208
+     }
+    },
+    "1000": {
+     "efect_clase_us": [
+      -0.7067,
+      -0.2061,
+      -0.1112
+     ],
+     "Papusa": {
+      "eroare_m": 31.12,
+      "est_m": -0.68,
+      "nord_m": 31.11,
+      "termen_comun_ceas_us": -0.7139
+     },
+     "masina": {
+      "eroare_m": 38.59,
+      "est_m": -1.95,
+      "nord_m": 38.54,
+      "termen_comun_ceas_us": -0.7115
+     }
+    }
+   }
+  },
+  {
+   "scenariu": "iarna extrema: zapada 2 m + inghet 2 m (sigma/100)",
+   "delta_clase": [
+    [
+     0.18728,
+     0.08728
+    ],
+    [
+     0.05567,
+     0.05508
+    ],
+    [
+     0.0317,
+     0.03519
+    ]
+   ],
+   "h": {
+    "500": {
+     "efect_clase_us": [
+      -0.3377,
+      -0.0981,
+      -0.0547
+     ],
+     "Papusa": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3377
+     },
+     "masina": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3377
+     }
+    },
+    "750": {
+     "efect_clase_us": [
+      -0.5224,
+      -0.1517,
+      -0.0837
+     ],
+     "Papusa": {
+      "eroare_m": 11.46,
+      "est_m": -0.25,
+      "nord_m": 11.46,
+      "termen_comun_ceas_us": -0.525
+     },
+     "masina": {
+      "eroare_m": 14.22,
+      "est_m": -0.72,
+      "nord_m": 14.2,
+      "termen_comun_ceas_us": -0.5241
+     }
+    },
+    "1000": {
+     "efect_clase_us": [
+      -0.7118,
+      -0.2085,
+      -0.1138
+     ],
+     "Papusa": {
+      "eroare_m": 31.25,
+      "est_m": -0.69,
+      "nord_m": 31.25,
+      "termen_comun_ceas_us": -0.7191
+     },
+     "masina": {
+      "eroare_m": 38.76,
+      "est_m": -1.95,
+      "nord_m": 38.71,
+      "termen_comun_ceas_us": -0.7166
+     }
+    }
+   }
+  },
+  {
+   "scenariu": "iarna doar pe munte (cristalin): zapada 1 m + inghet 1 m",
+   "delta_clase": [
+    [
+     0.1867,
+     0.08525
+    ],
+    [
+     0.05492,
+     0.05025
+    ],
+    [
+     0.03089,
+     0.02999
+    ]
+   ],
+   "h": {
+    "500": {
+     "efect_clase_us": [
+      -0.3359,
+      -0.0963,
+      -0.053
+     ],
+     "Papusa": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3359
+     },
+     "masina": {
+      "eroare_m": 0.0,
+      "est_m": -0.0,
+      "nord_m": 0.0,
+      "termen_comun_ceas_us": -0.3359
+     }
+    },
+    "750": {
+     "efect_clase_us": [
+      -0.5191,
+      -0.1485,
+      -0.0809
+     ],
+     "Papusa": {
+      "eroare_m": 11.45,
+      "est_m": -0.26,
+      "nord_m": 11.45,
+      "termen_comun_ceas_us": -0.5217
+     },
+     "masina": {
+      "eroare_m": 14.2,
+      "est_m": -0.72,
+      "nord_m": 14.18,
+      "termen_comun_ceas_us": -0.5208
+     }
+    },
+    "1000": {
+     "efect_clase_us": [
+      -0.7067,
+      -0.2034,
+      -0.1096
+     ],
+     "Papusa": {
+      "eroare_m": 31.2,
+      "est_m": -0.69,
+      "nord_m": 31.19,
+      "termen_comun_ceas_us": -0.7139
+     },
+     "masina": {
+      "eroare_m": 38.7,
+      "est_m": -1.95,
+      "nord_m": 38.65,
+      "termen_comun_ceas_us": -0.7115
+     }
+    }
+   }
+  },
+  {
+   "scenariu": "permafrost 15 m pe cristalin + zapada 1 m (limita superioara)",
+   "delta_clase": [
+    [
+     0.19223,
+     0.10243
+    ],
+    [
+     0.0551,
+     0.05097
+    ],
+    [
+     0.03106,
+     0.03071
+    ]
+   ],
+   "h": {
+    "500": {
+     "efect_clase_us": [
+      -0.3523,
+      -0.0967,
+      -0.0534
+     ],
+     "Papusa": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": -0.0,
+      "termen_comun_ceas_us": -0.3523
+     },
+     "masina": {
+      "eroare_m": 0.0,
+      "est_m": 0.0,
+      "nord_m": 0.0,
+      "termen_comun_ceas_us": -0.3523
+     }
+    },
+    "750": {
+     "efect_clase_us": [
+      -0.5492,
+      -0.1491,
+      -0.0814
+     ],
+     "Papusa": {
+      "eroare_m": 12.22,
+      "est_m": -0.28,
+      "nord_m": 12.22,
+      "termen_comun_ceas_us": -0.552
+     },
+     "masina": {
+      "eroare_m": 15.16,
+      "est_m": -0.76,
+      "nord_m": 15.14,
+      "termen_comun_ceas_us": -0.5511
+     }
+    },
+    "1000": {
+     "efect_clase_us": [
+      -0.7534,
+      -0.2044,
+      -0.1104
+     ],
+     "Papusa": {
+      "eroare_m": 33.59,
+      "est_m": -0.76,
+      "nord_m": 33.59,
+      "termen_comun_ceas_us": -0.7612
+     },
+     "masina": {
+      "eroare_m": 41.68,
+      "est_m": -2.1,
+      "nord_m": 41.62,
+      "termen_comun_ceas_us": -0.7586
+     }
+    }
+   }
+  }
+ ]
+}

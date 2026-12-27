@@ -18,6 +18,7 @@ import incarca
 import texte
 import vedere3d
 import ai_fila
+import sezon_dif
 from fizica import dtau_deminco_us
 
 C_M_US = 299.792458  # metres per microsecond
@@ -40,6 +41,7 @@ file = st.tabs(["3D view", "AI daily simulation", "About", "Calculator", "Homoge
 # ---------------------------------------------------------------- 3D view
 with file[0]:
     vedere3d.afiseaza()
+    sezon_dif.afiseaza()
 
 # ---------------------------------------------------------------- AI daily simulation
 with file[1]:
