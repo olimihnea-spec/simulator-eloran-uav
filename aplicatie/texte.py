@@ -42,7 +42,9 @@ and related rights. Academic use is permitted with citation of the source.
 The application code is released under the MIT licence (file `LICENSE` in the repository).
 
 **How to cite:** Gămulescu, O.-M. (2026). *eLoran UAV Simulator – altitude effect on the ground wave*
-[software application]. “Constantin Brâncuși” University of Târgu Jiu.
+[software application]. “Constantin Brâncuși” University of Târgu Jiu. Zenodo.
+[https://doi.org/10.5281/zenodo.25688652](https://doi.org/10.5281/zenodo.25688652)
+(all versions; version 1.0.0: [10.5281/zenodo.25688653](https://doi.org/10.5281/zenodo.25688653))
 
 **Registered research plan (OSF Registries, 27 Dec 2026):** Gămulescu, O.-M. (2026). *Altitude dependence of eLoran
 ground-wave delay for UAV receivers over low-conductivity mountainous terrain: study plan.*

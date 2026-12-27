@@ -21,6 +21,10 @@ when the receiver flies at drone altitude over poorly conducting mountainous ter
 - **Parâng terrain**: Copernicus DEM GLO-30 and the radius within which the ground under the drone matters.
 - **Research, rights, legislation, references, GDPR**: in the app tabs.
 
+## How to cite
+Gămulescu, O.-M. (2026). *eLoran UAV Simulator* (software). Zenodo. [https://doi.org/10.5281/zenodo.25688652](https://doi.org/10.5281/zenodo.25688652)
+(all versions; v1.0.0: [10.5281/zenodo.25688653](https://doi.org/10.5281/zenodo.25688653))
+
 ## Registered research plan
 OSF Registries, 27 Dec 2026: [https://doi.org/10.17605/OSF.IO/DR5TP](https://doi.org/10.17605/OSF.IO/DR5TP)
 
