@@ -61,7 +61,7 @@ def subteran():
             ("Graphitic schist, 10 Ω·m", 5, "≈0", -172.5, -0.018),
             ("Very graphite-rich schist, ~30 S/m", 0.3, "≈0", "<-1000", -0.001)],
             columns=["Rock", "1/e depth at 100 kHz (m)", "Field left at 100 m (%)", "Loss at 100 m (dB)",
-                     "Height effect at 1000 m (µs)"]), hide_index=True, width="stretch")
+                     "Height effect at 1000 m (µs)"]).astype(str), hide_index=True, width="stretch")
         st.markdown("""
 - **Physics.** At 100 kHz the field decays with depth more slowly in poorly conducting rock (1/e depth about 230 m in
   crystalline rock) and very fast in conducting rock. The values above are for a plane wave in uniform rock (two methods:
