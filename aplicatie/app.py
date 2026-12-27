@@ -23,7 +23,7 @@ from fizica import dtau_deminco_us
 C_M_US = 299.792458  # metres per microsecond
 
 st.set_page_config(page_title="eLoran UAV Simulator", layout="wide")
-st.image(str(Path(__file__).parent / "imagini" / "eloran_interfata.webp"), width="stretch")
+st.image(str(Path(__file__).parent / "imagini" / "eloran_interfata_en.webp"), width="stretch")
 st.title("eLoran simulator for drones – the altitude effect")
 st.caption("Working version, 27 December 2026. Research results, not yet confirmed by measurements. "
            "© 2026 Oliviu-Mihnea Gămulescu, “Constantin Brâncuși” University of Târgu Jiu.")

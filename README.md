@@ -1,6 +1,6 @@
 # eLoran UAV Simulator – altitude effect on the ground wave
 
-![eLoran system](aplicatie/imagini/eloran_interfata.webp)
+![eLoran system](aplicatie/imagini/eloran_interfata_en.webp)
 
 Streamlit research application: how the delay of the eLoran signal (100 kHz, ground wave) changes
 when the receiver flies at drone altitude over poorly conducting mountainous terrain (Parâng Mountains, Romania).
