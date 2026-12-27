@@ -68,16 +68,23 @@ def subteran():
   exact formula and, for conducting rock, the classical skin-depth formula 503·√(ρ/f), which agree; for crystalline rock
   the classical formula does not apply because displacement currents are not negligible). Tunnel geometry, antenna type
   (H-field loop) and underground noise are not modelled.
-- **Published evidence found so far** (not yet read in full):
-  - a 2017 paper, *Possible applications of eLoran system for positioning and timing synchronization in underground
-    mining*, reports Loran signal levels measured outdoors, indoors and underground, with a moderate drop underground;
-  - patent applications on Loran-based underground geolocation (e.g. US 2009/0146864 A1) report reception in a tunnel
-    about 45 m deep with an H-field antenna; these are the inventors' own claims, not independent peer-reviewed results.
+- **Published evidence (sources checked 27 Dec 2026):**
+  - Rusu (2017), *Possible applications of eLoran system for positioning and timing synchronization in underground
+    mining*, SGEM 2017 Proceedings, vol. 17, book 2.2, doi:10.5593/sgem2017/22/s09.057 (bibliographic data confirmed;
+    full text not yet read, so its measurements are not quoted here);
+  - Zank & Buchanan, patent application US 2009/0146864 A1 (BAE Systems; status: abandoned): a handheld Loran-C receiver
+    with a two-axis H-field loop antenna, carried 50 to 150 ft (15–45 m) below the surface, still heard the Loran signal;
+    in a cavern 50 ft (15 m) deep it obtained fixes with a standard deviation of about 11.9 ft (latitude) and 39.8 ft
+    (longitude). These are the inventors' own results, not independently reviewed;
+  - NIOSH (CDC) tutorial on mine communication: waves propagate directly through the earth only at very low frequencies
+    (below about 10 kHz); at 100–1,000 kHz they couple to and travel along metallic conductors (cables, rails, pipes).
+    In a real mine, a 100 kHz signal may therefore arrive partly along such conductors rather than through the rock.
 - **Graphite.** The Parâng area contains graphite: the Baia de Fier deposit, on the southern side of the massif, which the
   Romanian government decided in 2026 to reopen (press reports). Graphitic schists conduct far better than ordinary
   crystalline rock: about 10–100 Ω·m in a textbook table based on Telford et al. (1990) (to be checked in the original),
-  and up to about 30 S/m in very graphite-rich samples (*Complex conductivity of graphitic schists and sandstones*,
-  JGR Solid Earth 2019, doi:10.1029/2019JB017628). Two consequences: (1) inside graphitic rock the signal would be lost
+  and about 30 S/m in one very graphite-rich black-schist core (Abdulsamad, Revil et al. 2019, *Complex conductivity
+  of graphitic schists and sandstones*, JGR Solid Earth 124(8), 8223–8249, doi:10.1029/2019JB017628; measured at
+  10 mHz–45 kHz, so the value at 100 kHz is an extrapolation). Two consequences: (1) inside graphitic rock the signal would be lost
   within metres to tens of metres; (2) above it, the height effect would be locally much smaller. The 1:5M geological map
   (IGME5000) used here does not resolve such lenses, so the ground classes near graphite bodies are uncertain.
 - **Status:** plausible in poorly conducting rock and at moderate depth; not shown for graphitic rock. No measurement
