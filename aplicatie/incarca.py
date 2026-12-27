@@ -10,6 +10,19 @@ from pathlib import Path
 
 import pandas as pd
 
+# English labels for the Romanian values stored in the result files
+EN = {"acelasi_sol_campie_3": "same ground, plain 3 mS/m", "acelasi_sol_munte_0.3": "same ground, mountain 0.3 mS/m",
+      "vest_munte_0.1_rest_campie_3": "west mountain 0.1, rest plain 3", "vest_munte_0.3_rest_campie_3": "west mountain 0.3, rest plain 3",
+      "Papusa": "Papusa Peak", "punct_masina_v02": "car point", "aproape": "near-weighted", "uniform": "uniform",
+      "apropiat": "nearest", "biliniar": "bilinear"}
+
+
+def en(df, *cols):
+    """Replace Romanian category values with English labels."""
+    for c in cols:
+        df[c] = df[c].map(lambda v: EN.get(v, v))
+    return df
+
 RADACINA = Path(__file__).resolve().parent.parent
 REZ = RADACINA / "rezultate"
 DATE = RADACINA / "date"

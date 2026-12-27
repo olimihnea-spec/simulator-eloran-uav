@@ -1,89 +1,89 @@
-"""texte.py - textele statice ale aplicatiei (autor, drepturi, legislatie, bibliografie, GDPR).
+"""texte.py - static texts of the app (author, rights, legislation, references, GDPR), in English.
 
-Ce face : tine textele in Markdown, separat de logica aplicatiei.
-Citeste : nimic.  Scrie: nimic.
+Ce face : keeps the Markdown texts separate from the app logic (Romanian original: arhiva_app_ro_27decembrie2026/).
+Citeste : nothing.  Scrie: nothing.
 Apelat de: app.py
 """
 
 AUTOR = """
-**Prof. Asociat Dr. Oliviu-Mihnea Gămulescu**
-Universitatea „Constantin Brâncuși” din Târgu Jiu
+**Adjunct Professor Dr. Oliviu-Mihnea Gămulescu**
+“Constantin Brâncuși” University of Târgu Jiu, Romania
 
 Web of Science ResearcherID: RRY-8528-2026
-[Pagina academică](https://olimihnea-spec.github.io)
+[Academic page](https://olimihnea-spec.github.io)
 """
 
 CERCETARE = """
-### Cercetarea
-Proiect independent de cercetare al autorului (decembrie 2026). Studiem cum se schimbă
-întârzierea semnalului eLoran (100 kHz, undă de sol) când receptorul nu stă la sol, ci zboară
-la altitudinea unei drone, peste relief muntos slab conductor (Munții Parâng, Gorj).
+### The research
+Independent research project of the author (December 2026). We study how the delay of the
+eLoran signal (100 kHz, ground wave) changes when the receiver is not on the ground but flies
+at drone altitude over low-conductivity mountainous terrain (Parâng Mountains, Gorj, Romania).
 
-**Ce am constatat până acum (rezultate de lucru, neconfirmate prin măsurători):**
-- efectul altitudinii depinde aproape numai de solul de sub antenă, nu de distanța până la stație;
-- trei metode independente concordă (LFMF, GRWAVE și formula DeMinco, cu diferențe de 1–10 %);
-- dacă solul e același spre toate stațiile, efectul îl preia ceasul receptorului; dacă solul
-  diferă pe direcții, eroarea orizontală crește cu altitudinea (zeci până la sute de metri în scenarii sintetice extreme);
-- solul contează pe o rază care crește cu altitudinea (verificat numeric cu teorema compensației): la 1000 m
-  ~1/2 din efect vine din primul kilometru și ~3/4 din primii 5 km; la Păpușa, cu această pondere, eroarea
-  orizontală estimată este ~1 m la 500 m și ~35 m la 1000 m (regulă de sol ilustrativă).
+**Findings so far (working results, not yet confirmed by measurements):**
+- the altitude effect depends almost only on the ground beneath the antenna, not on the distance to the station;
+- three independent methods agree (LFMF, GRWAVE and the DeMinco formula, with differences of 1–10 %);
+- if the ground is the same towards all stations, the receiver clock absorbs the effect; if the ground
+  differs by direction, the horizontal error grows with altitude (tens to hundreds of metres in extreme synthetic scenarios);
+- the ground matters within a radius that grows with altitude (checked numerically with the compensation theorem):
+  at 1000 m, about 1/2 of the effect comes from the first kilometre and about 3/4 from the first 5 km; at Păpușa Peak,
+  with this weighting, the estimated horizontal error is about 1 m at 500 m and about 35 m at 1000 m (illustrative ground rule);
+- the compensation method has an intrinsic bias of about 0.03 µs: usable at 1000 m (about 6 %), not at 120 m.
 
-**Ce rămâne deschis:** conductivitatea măsurată a solului în zonă, câmpul apropiat (altitudini mici, ~120 m)
-și validarea prin zbor.
+**Still open:** measured ground conductivity in the area, an exact solver for low altitudes (about 120 m)
+and flight validation.
 """
 
 DREPTURI = """
-### Drepturi de autor
-© 2026 Oliviu-Mihnea Gămulescu. Toate drepturile asupra conținutului științific (texte,
-rezultate, figuri, ilustrația de deschidere) sunt rezervate autorului, conform Legii nr. 8/1996
-privind dreptul de autor și drepturile conexe. Utilizarea în scop academic este permisă cu
-citarea sursei.
+### Copyright
+© 2026 Oliviu-Mihnea Gămulescu. All rights to the scientific content (texts, results, figures,
+opening illustration) are reserved by the author, under Romanian Law no. 8/1996 on copyright
+and related rights. Academic use is permitted with citation of the source.
 
-Codul aplicației este distribuit sub licența MIT (fișierul `LICENSE` din depozit).
+The application code is released under the MIT licence (file `LICENSE` in the repository).
 
-**Cum se citează:** Gămulescu, O.-M. (2026). *Simulator eLoran UAV – efectul altitudinii asupra
-undei de sol* [aplicație software]. Universitatea „Constantin Brâncuși” din Târgu Jiu.
+**How to cite:** Gămulescu, O.-M. (2026). *eLoran UAV Simulator – altitude effect on the ground wave*
+[software application]. “Constantin Brâncuși” University of Târgu Jiu.
 
-**Planul de cercetare înregistrat (OSF Registries, 27.12.2026):** Gămulescu, O.-M. (2026). *Altitude dependence of eLoran
+**Registered research plan (OSF Registries, 27 Dec 2026):** Gămulescu, O.-M. (2026). *Altitude dependence of eLoran
 ground-wave delay for UAV receivers over low-conductivity mountainous terrain: study plan.*
 [https://doi.org/10.17605/OSF.IO/DR5TP](https://doi.org/10.17605/OSF.IO/DR5TP)
 
-**Date terțe:**
-- Relief: Copernicus DEM GLO-30. © DLR e.V. 2010-2014 și © Airbus Defence and Space GmbH
-  2014-2018, furnizat în cadrul programului COPERNICUS de Uniunea Europeană și ESA.
-  Aplicația conține doar rezultate derivate, nu datele DEM.
-- GRWAVE (versiunea PC CCIR 1990) a fost rulat local; codul lui nu este redistribuit.
-- Recomandările ITU-R sunt citate, nu redistribuite.
+**Third-party data:**
+- Terrain: Copernicus DEM GLO-30. © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH
+  2014-2018 provided under COPERNICUS by the European Union and ESA. The application contains
+  only derived (resampled) products, not the original DEM tiles.
+- GRWAVE (CCIR PC version, 1990) was run locally; its code is not redistributed.
+- ITU-R Recommendations are cited, not redistributed.
 """
 
 LEGISLATIE = """
-### Cadrul legal și normativ
-**Protecția datelor și drepturi de autor**
-- Regulamentul (UE) 2016/679 (Regulamentul general privind protecția datelor, GDPR).
-- Legea nr. 190/2018 privind măsuri de punere în aplicare a Regulamentului (UE) 2016/679.
-- Legea nr. 8/1996 privind dreptul de autor și drepturile conexe.
+### Legal and normative framework
+**Data protection and copyright**
+- Regulation (EU) 2016/679 (General Data Protection Regulation, GDPR).
+- Romanian Law no. 190/2018 on measures implementing Regulation (EU) 2016/679.
+- Romanian Law no. 8/1996 on copyright and related rights.
 
-**Drone (sisteme de aeronave fără pilot)**
-- Regulamentul delegat (UE) 2019/945 privind sistemele de aeronave fără pilot.
-- Regulamentul de punere în aplicare (UE) 2019/947 privind normele și procedurile pentru
-  operarea aeronavelor fără pilot.
-- Regulamentul de punere în aplicare (UE) 2021/664 privind un cadru de reglementare pentru U-space.
+**Drones (unmanned aircraft systems)**
+- Commission Delegated Regulation (EU) 2019/945 on unmanned aircraft systems.
+- Commission Implementing Regulation (EU) 2019/947 on the rules and procedures for the
+  operation of unmanned aircraft.
+- Commission Implementing Regulation (EU) 2021/664 on a regulatory framework for the U-space.
 
-**Date de observare a Pământului**
-- Regulamentul delegat (UE) nr. 1159/2013 privind accesul la datele Copernicus.
+**Earth observation data**
+- Commission Delegated Regulation (EU) No 1159/2013 on access to Copernicus data.
 
-**Propagare radio (recomandări tehnice)**
+**Radio propagation (technical recommendations)**
 - ITU-R P.368-10 (08/2022), *Ground-wave propagation prediction method for frequencies between 10 kHz and 30 MHz*.
 - ITU-R P.832-4 (2015), *World Atlas of Ground Conductivities*.
 
-*Aplicația este un instrument didactic și de cercetare. Nu este un instrument operațional de
-navigație și nu înlocuiește procedurile aprobate pentru zbor.*
+*This application is a teaching and research tool. It is not an operational navigation tool
+and does not replace approved flight procedures.*
 """
 
 BIBLIOGRAFIE = """
-### Bibliografie
+### References
 1. Blazyk, J., Diggle, D. (2007). *Computer Modeling of Loran-C Additional Secondary Factors*
-   (programul BALOR). ILA-36, Orlando, FL, octombrie 2007. Ohio University, Avionics Engineering Center.
+   (BALOR program). ILA-36, Orlando, FL, October 2007. Ohio University, Avionics Engineering Center.
 2. Boian, V.-I., Palcu, M., Popa, I., Scrădeanu, D. (2019). Modelling geological structure in the
    southern part of Suhard Mountains using electrical vertical surveys and continuous coring
    boreholes. *Revista Minelor / Mining Revue*, 25(4).
@@ -104,21 +104,21 @@ BIBLIOGRAFIE = """
 11. Wait, J.R. (1961). On the theory of mixed-path ground-wave propagation on a spherical earth.
     *Journal of Research of the National Bureau of Standards – D. Radio Propagation*, 65D(4), 401.
 
-**Software și date:** LFMF (NTIA, implementarea ITU-R P.368); GRWAVE (CCIR, versiunea PC 1990);
+**Software and data:** LFMF (NTIA, implementation of ITU-R P.368); GRWAVE (CCIR, PC version 1990);
 Copernicus DEM GLO-30.
 """
 
 GDPR = """
-### Confidențialitate și protecția datelor (GDPR)
-- **Aplicația nu colectează date cu caracter personal.** Nu are formulare, conturi, cookie-uri
-  proprii sau încărcare de fișiere. Valorile alese în calculator nu se salvează.
-- **Datele afișate** sunt rezultate de modelare fizică și coordonate publice ale unor stații radio
-  istorice. Nu conțin date despre persoane.
-- **Găzduirea:** aplicația rulează pe Streamlit Community Cloud. Furnizorul platformei poate
-  prelucra date tehnice de acces (de exemplu adresa IP), conform propriei politici de
-  confidențialitate. Autorul nu are acces la aceste date și nu le folosește.
-- **Drepturile dumneavoastră** (acces, rectificare, ștergere, opoziție) sunt cele prevăzute de
-  Regulamentul (UE) 2016/679 și de Legea nr. 190/2018. Plângeri se pot adresa Autorității
-  Naționale de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP).
-- Contact: prin pagina academică a autorului.
+### Privacy and data protection (GDPR)
+- **The application does not collect personal data.** It has no forms, accounts, own cookies
+  or file uploads. The values chosen in the calculator are not stored.
+- **The data shown** are physical modelling results and public coordinates of historical radio
+  stations. They contain no data about persons.
+- **Hosting:** the application runs on Streamlit Community Cloud. The platform provider may
+  process technical access data (for example the IP address) under its own privacy policy.
+  The author has no access to these data and does not use them.
+- **Your rights** (access, rectification, erasure, objection) are those provided by
+  Regulation (EU) 2016/679 and Romanian Law no. 190/2018. Complaints may be addressed to the
+  Romanian National Supervisory Authority for Personal Data Processing (ANSPDCP).
+- Contact: through the author's academic page.
 """

@@ -1,35 +1,39 @@
-# Simulator eLoran UAV – efectul altitudinii asupra undei de sol
+# eLoran UAV Simulator – altitude effect on the ground wave
 
-![Sistem eLoran](aplicatie/imagini/eloran_interfata.webp)
+![eLoran system](aplicatie/imagini/eloran_interfata.webp)
 
-Aplicație Streamlit de cercetare: cum se schimbă întârzierea semnalului eLoran (100 kHz, undă de sol)
-când receptorul zboară la altitudinea unei drone, peste relief muntos slab conductor (Munții Parâng, Gorj).
+Streamlit research application: how the delay of the eLoran signal (100 kHz, ground wave) changes
+when the receiver flies at drone altitude over poorly conducting mountainous terrain (Parâng Mountains, Romania).
 
-**Autor:** Prof. Asociat Dr. Oliviu-Mihnea Gămulescu, Universitatea „Constantin Brâncuși” din Târgu Jiu
+**Live app:** https://simulator-eloran-uav.streamlit.app/
+
+**Author:** Adjunct Professor Dr. Oliviu-Mihnea Gămulescu, “Constantin Brâncuși” University of Târgu Jiu, Romania
 (Web of Science ResearcherID RRY-8528-2026).
 
-## Conținut
-- **Calculator**: factorul de înălțime DeMinco (NTIA 86-203), calculat în direct.
-- **Sol omogen**: rezultate precalculate LFMF (ITU-R P.368) și GRWAVE.
-- **Lanțul 7990**: geometria fostelor stații Loran-C, folosită doar ca exemplu ipotetic.
-- **Relief Parâng**: Copernicus DEM GLO-30 și raza pe care contează solul de sub dronă.
-- **Cercetarea, drepturile, legislația, bibliografia, GDPR**: în filele aplicației.
+## Contents
+- **3D view**: Parâng terrain, a drone above Păpușa Peak and a car on the ground, with WGS84 coordinates,
+  altitude above sea level, height above ground and the estimated eLoran error.
+- **Calculator**: DeMinco height-gain factor (NTIA 86-203), computed live.
+- **Homogeneous ground**: precomputed LFMF (ITU-R P.368) and GRWAVE results.
+- **Chain 7990**: geometry of the former Loran-C stations, used only as a hypothetical example.
+- **Parâng terrain**: Copernicus DEM GLO-30 and the radius within which the ground under the drone matters.
+- **Research, rights, legislation, references, GDPR**: in the app tabs.
 
-## Planul de cercetare înregistrat
-OSF Registries, 27.12.2026: [https://doi.org/10.17605/OSF.IO/DR5TP](https://doi.org/10.17605/OSF.IO/DR5TP)
+## Registered research plan
+OSF Registries, 27 Dec 2026: [https://doi.org/10.17605/OSF.IO/DR5TP](https://doi.org/10.17605/OSF.IO/DR5TP)
 
-## Rulare locală
+## Run locally
 ```
 pip install -r requirements.txt
 streamlit run aplicatie/app.py
 ```
 
-## Limite
-Rezultate de lucru, neconfirmate prin măsurători. Regula altitudine → conductivitate este ilustrativă.
-Instrument didactic și de cercetare, nu instrument operațional de navigație.
+## Limits
+Working results, not yet confirmed by measurements. The altitude → conductivity rule is illustrative.
+Teaching and research tool, not an operational navigation tool.
 
-## Drepturi
-Cod: licența MIT. Conținut științific și ilustrație: © 2026 Oliviu-Mihnea Gămulescu, toate drepturile rezervate
-(utilizare academică permisă cu citarea sursei). Relief: © DLR e.V. 2010-2014 și © Airbus Defence and Space GmbH
-2014-2018, furnizat în cadrul programului COPERNICUS de Uniunea Europeană și ESA (în depozit sunt doar rezultate derivate).
-Codul GRWAVE nu este inclus.
+## Rights
+Code: MIT licence. Scientific content and illustration: © 2026 Oliviu-Mihnea Gămulescu, all rights reserved
+(academic use permitted with citation). Terrain: © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH
+2014-2018 provided under COPERNICUS by the European Union and ESA (the repository holds only derived results).
+The GRWAVE code is not included.
