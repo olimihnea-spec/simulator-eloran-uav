@@ -32,7 +32,8 @@ def afiseaza():
     rec, jur = incarca.ai_recomandari(), incarca.ai_jurnal()
     st.subheader("AI daily simulation: where and how high the drone keeps a small eLoran error")
     st.write(f"Every day the simulator generates new random situations (drone position, height 500–1000 m above ground, "
-             f"uncertain ground conductivity and permittivity); a machine-learning emulator (gradient boosting) learns "
+             f"uncertain conductivity of each rock class and permittivity; rock classes from the IGME5000 geological map: "
+             f"crystalline, consolidated sedimentary, unconsolidated); a machine-learning emulator (gradient boosting) learns "
              f"from all days. Last update: **{rec['data']}**, **{rec['scenarii_folosite']}** simulated situations.")
     lat, lon = rec["lat"], rec["lon"]
     c1, c2 = st.columns(2)
@@ -48,7 +49,8 @@ def afiseaza():
     sens = incarca.ai_sensibilitate()
     st.markdown("**Which input drives the error? Sobol sensitivity indices**")
     et = {"lat": "latitude (place)", "lon": "longitude (place)", "h_m": "height above ground",
-          "sig_munte": "mountain conductivity", "sig_deal": "hill conductivity", "sig_campie": "plain conductivity",
+          "sig_munte": "crystalline rock conductivity", "sig_deal": "consolidated sediment conductivity",
+          "sig_campie": "unconsolidated sediment conductivity",
           "eps": "permittivity"}
     fig = go.Figure()
     for k, (nume, sursa) in enumerate((("total (direct simulator)", "direct"), ("first order (direct simulator)", "direct"),
@@ -74,6 +76,9 @@ def afiseaza():
                      "95 % limit covers (share)": j.get("acoperire_p95_zi_noua")})
     st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
     st.caption("Limits: the AI imitates the simulator, it does not learn from measurements. Recommendations inherit all "
-               "simulator assumptions (hypothetical stations of chain 7990, illustrative ground rule, smooth Earth, "
+               "simulator assumptions (hypothetical stations of chain 7990, ground classes from the IGME5000 1:5M geological map, "
+               "conductivity ranges per class from literature, smooth Earth, "
                "DeMinco height-gain formula, radial weighting). Heights below 500 m are excluded (method not reliable there). "
-               "After a single day the 95 % model is cautious (overestimates by up to about 40 % in direct checks).")
+               "Since 27 Dec 2026 the ground classes come from geology (IGME5000) instead of the earlier altitude rule; "
+               "the learning series restarted then. Data source: IGME5000 © BGR, Hannover, 2005. "
+               "The geological map itself is not redistributed here.")

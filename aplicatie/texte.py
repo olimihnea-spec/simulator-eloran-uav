@@ -27,7 +27,10 @@ at drone altitude over low-conductivity mountainous terrain (Parâng Mountains, 
 - the ground matters within a radius that grows with altitude (checked numerically with the compensation theorem):
   at 1000 m, about 1/2 of the effect comes from the first kilometre and about 3/4 from the first 5 km; at Păpușa Peak,
   with this weighting, the estimated horizontal error is about 1 m at 500 m and about 35 m at 1000 m (illustrative ground rule);
-- the compensation method has an intrinsic bias of about 0.03 µs: usable at 1000 m (about 6 %), not at 120 m.
+- the compensation method has an intrinsic bias of about 0.03 µs: usable at 1000 m (about 6 %), not at 120 m;
+- with ground classes from geology (IGME5000) instead of the altitude rule, the error changes markedly in places
+  (e.g. at the car point at 1000 m: about 38 m instead of about 14 m); what matters most is where each rock type lies
+  relative to the stations (Sobol analysis).
 
 **Still open:** measured ground conductivity in the area, an exact solver for low altitudes (about 120 m)
 and flight validation.
@@ -55,6 +58,9 @@ ground-wave delay for UAV receivers over low-conductivity mountainous terrain: s
   2014-2018 provided under COPERNICUS by the European Union and ESA. The application contains
   only derived (resampled) products, not the original DEM tiles.
 - GRWAVE (CCIR PC version, 1990) was run locally; its code is not redistributed.
+- Geology: Data source: IGME5000 © BGR, Hannover, 2005 (Asch, K., The 1:5 Million International Geological Map
+  of Europe and Adjacent Areas, doi:10.25928/igme-5000). Used locally to classify rock types; the map and its
+  derived class grid are not redistributed, only the resulting error estimates.
 - ITU-R Recommendations are cited, not redistributed.
 """
 
@@ -84,26 +90,28 @@ and does not replace approved flight procedures.*
 
 BIBLIOGRAFIE = """
 ### References
-1. Blazyk, J., Diggle, D. (2007). *Computer Modeling of Loran-C Additional Secondary Factors*
+1. Asch, K. (2005). *The 1:5 Million International Geological Map of Europe and Adjacent Areas (IGME 5000)*.
+   BGR, Hannover. doi:10.25928/igme-5000
+2. Blazyk, J., Diggle, D. (2007). *Computer Modeling of Loran-C Additional Secondary Factors*
    (BALOR program). ILA-36, Orlando, FL, October 2007. Ohio University, Avionics Engineering Center.
-2. Boian, V.-I., Palcu, M., Popa, I., Scrădeanu, D. (2019). Modelling geological structure in the
+3. Boian, V.-I., Palcu, M., Popa, I., Scrădeanu, D. (2019). Modelling geological structure in the
    southern part of Suhard Mountains using electrical vertical surveys and continuous coring
    boreholes. *Revista Minelor / Mining Revue*, 25(4).
-3. DeMinco, N. (1986). *Ground-wave Analysis Model for MF Broadcast Systems*. NTIA Report 86-203.
+4. DeMinco, N. (1986). *Ground-wave Analysis Model for MF Broadcast Systems*. NTIA Report 86-203.
    U.S. Department of Commerce.
-4. Hill, D.A. (1982). *HF Ground Wave Propagation over Forested and Built-up Terrain*. NTIA Report 82-114.
-5. Hufford, G.A. (1952). An integral equation approach to the problem of wave propagation over an
+5. Hill, D.A. (1982). *HF Ground Wave Propagation over Forested and Built-up Terrain*. NTIA Report 82-114.
+6. Hufford, G.A. (1952). An integral equation approach to the problem of wave propagation over an
    irregular surface. *Quarterly of Applied Mathematics*, 9, 391.
-6. ITU-R (2022). Recommendation P.368-10. Ground-wave propagation prediction method for
+7. ITU-R (2022). Recommendation P.368-10. Ground-wave propagation prediction method for
    frequencies between 10 kHz and 30 MHz. Geneva: ITU.
-7. ITU-R (2015). Recommendation P.832-4. World Atlas of Ground Conductivities. Geneva: ITU.
-8. Millington, G. (1949). Ground-wave propagation over an inhomogeneous smooth earth.
+8. ITU-R (2015). Recommendation P.832-4. World Atlas of Ground Conductivities. Geneva: ITU.
+9. Millington, G. (1949). Ground-wave propagation over an inhomogeneous smooth earth.
    *Proceedings of the IEE*, 96, Part III, 53–64.
-9. Ott, R.H., Vogler, L.E., Hufford, G.A. (1979). *Ground Wave Propagation over Irregular,
+10. Ott, R.H., Vogler, L.E., Hufford, G.A. (1979). *Ground Wave Propagation over Irregular,
    Inhomogeneous Terrain: Comparisons of Calculations and Measurements*. NTIA Report TR-79-20.
-10. Popescu, R., Vespremeanu-Stroe, A., Onaca, A., Cruceru, N. (2015). Permafrost research in the
+11. Popescu, R., Vespremeanu-Stroe, A., Onaca, A., Cruceru, N. (2015). Permafrost research in the
     granitic massifs of Southern Carpathians (Parâng Mountains). *Zeitschrift für Geomorphologie*, 59(1), 1–20.
-11. Wait, J.R. (1961). On the theory of mixed-path ground-wave propagation on a spherical earth.
+12. Wait, J.R. (1961). On the theory of mixed-path ground-wave propagation on a spherical earth.
     *Journal of Research of the National Bureau of Standards – D. Radio Propagation*, 65D(4), 401.
 
 **Software and data:** LFMF (NTIA, implementation of ITU-R P.368); GRWAVE (CCIR, PC version 1990);
