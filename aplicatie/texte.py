@@ -44,6 +44,10 @@ Codul aplicației este distribuit sub licența MIT (fișierul `LICENSE` din depo
 **Cum se citează:** Gămulescu, O.-M. (2026). *Simulator eLoran UAV – efectul altitudinii asupra
 undei de sol* [aplicație software]. Universitatea „Constantin Brâncuși” din Târgu Jiu.
 
+**Planul de cercetare înregistrat (OSF Registries, 27.12.2026):** Gămulescu, O.-M. (2026). *Altitude dependence of eLoran
+ground-wave delay for UAV receivers over low-conductivity mountainous terrain: study plan.*
+[https://doi.org/10.17605/OSF.IO/DR5TP](https://doi.org/10.17605/OSF.IO/DR5TP)
+
 **Date terțe:**
 - Relief: Copernicus DEM GLO-30. © DLR e.V. 2010-2014 și © Airbus Defence and Space GmbH
   2014-2018, furnizat în cadrul programului COPERNICUS de Uniunea Europeană și ESA.

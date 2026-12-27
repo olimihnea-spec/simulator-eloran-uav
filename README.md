@@ -15,6 +15,9 @@ când receptorul zboară la altitudinea unei drone, peste relief muntos slab con
 - **Relief Parâng**: Copernicus DEM GLO-30 și raza pe care contează solul de sub dronă.
 - **Cercetarea, drepturile, legislația, bibliografia, GDPR**: în filele aplicației.
 
+## Planul de cercetare înregistrat
+OSF Registries, 27.12.2026: [https://doi.org/10.17605/OSF.IO/DR5TP](https://doi.org/10.17605/OSF.IO/DR5TP)
+
 ## Rulare locală
 ```
 pip install -r requirements.txt
