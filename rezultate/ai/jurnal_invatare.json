@@ -4,12 +4,12 @@
   "scenarii_noi": 3000,
   "scenarii_total": 3000,
   "test_20pc_emulator": {
-   "MAE_m": 2.889,
-   "P95_abs_m": 10.195
+   "MAE_m": 2.515,
+   "P95_abs_m": 8.868
   },
   "test_20pc_reper_media": {
-   "MAE_m": 9.327,
-   "P95_abs_m": 24.994
+   "MAE_m": 12.779,
+   "P95_abs_m": 31.872
   }
  }
 ]
