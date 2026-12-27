@@ -77,3 +77,9 @@ def ai_jurnal():
 def ai_sensibilitate():
     """Sobol sensitivity indices (ai_s04_sensibilitate)."""
     return _json(REZ / "ai" / "sensibilitate.json")
+
+
+def ai_raport_en():
+    """Automatic daily report, English summary (ai_s05_raport)."""
+    p = REZ / "ai" / "raport_zilnic_en.md"
+    return p.read_text(encoding="utf-8") if p.exists() else ""

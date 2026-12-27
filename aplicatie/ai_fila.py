@@ -35,6 +35,9 @@ def afiseaza():
              f"uncertain conductivity of each rock class and permittivity; rock classes from the IGME5000 geological map: "
              f"crystalline, consolidated sedimentary, unconsolidated); a machine-learning emulator (gradient boosting) learns "
              f"from all days. Last update: **{rec['data']}**, **{rec['scenarii_folosite']}** simulated situations.")
+    rap = incarca.ai_raport_en()
+    if rap:
+        st.info(rap)
     lat, lon = rec["lat"], rec["lon"]
     c1, c2 = st.columns(2)
     prag = c1.radio("Error limit (95 % of ground cases)", rec["praguri_m"], format_func=lambda v: f"{v} m", horizontal=True)
