@@ -1,0 +1,16 @@
+{
+  "title": "eLoran UAV Simulator: altitude effect on the eLoran ground wave over low-conductivity mountainous terrain",
+  "upload_type": "software",
+  "description": "<p>Streamlit research application that models how the eLoran (100 kHz) ground-wave delay changes when the receiver flies at drone altitude over poorly conducting mountainous terrain (Parâng Mountains, Romania). It includes precomputed LFMF (ITU-R P.368) and GRWAVE results, the DeMinco height-gain formula, a compensation-theorem radial weighting, a 3D terrain view and a daily simulation with a machine-learning emulator. Working results, not yet confirmed by measurements; teaching and research tool, not an operational navigation tool.</p><p>Code: MIT licence. Scientific content and illustration: © 2026 Oliviu-Mihnea Gămulescu, all rights reserved (academic use permitted with citation), as stated in the LICENSE file. Terrain: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA (derived products only).</p>",
+  "creators": [
+    {"name": "Gămulescu, Oliviu-Mihnea", "affiliation": "\"Constantin Brâncuși\" University of Târgu Jiu"}
+  ],
+  "license": "MIT",
+  "keywords": ["eLoran", "ground-wave propagation", "UAV", "drone navigation", "GNSS resilience",
+               "additional secondary factor", "ground conductivity", "Carpathians", "Romania", "PNT"],
+  "related_identifiers": [
+    {"identifier": "10.17605/OSF.IO/DR5TP", "relation": "isDocumentedBy", "scheme": "doi"},
+    {"identifier": "https://simulator-eloran-uav.streamlit.app/", "relation": "isSupplementedBy", "scheme": "url"}
+  ],
+  "language": "eng"
+}

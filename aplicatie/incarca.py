@@ -72,3 +72,8 @@ def ai_recomandari():
 def ai_jurnal():
     """Daily AI learning log."""
     return _json(REZ / "ai" / "jurnal_invatare.json")
+
+
+def ai_sensibilitate():
+    """Sobol sensitivity indices (ai_s04_sensibilitate)."""
+    return _json(REZ / "ai" / "sensibilitate.json")

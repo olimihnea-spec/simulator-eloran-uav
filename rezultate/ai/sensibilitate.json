@@ -1,0 +1,66 @@
+{
+ "metoda": "Sobol: S1 Saltelli 2010, ST Jansen 1999; intrari independente uniforme (sigma log)",
+ "model_din_data": "2026-12-27",
+ "N_emulator": 20000,
+ "N_direct": 1500,
+ "emulator": {
+  "lat": {
+   "S1": 0.287,
+   "ST": 0.498
+  },
+  "lon": {
+   "S1": 0.006,
+   "ST": 0.099
+  },
+  "h_m": {
+   "S1": 0.365,
+   "ST": 0.512
+  },
+  "sig_munte": {
+   "S1": 0.047,
+   "ST": 0.123
+  },
+  "sig_deal": {
+   "S1": 0.002,
+   "ST": 0.013
+  },
+  "sig_campie": {
+   "S1": 0.009,
+   "ST": 0.018
+  },
+  "eps": {
+   "S1": 0.024,
+   "ST": 0.064
+  }
+ },
+ "direct": {
+  "lat": {
+   "S1": 0.272,
+   "ST": 0.579
+  },
+  "lon": {
+   "S1": 0.03,
+   "ST": 0.254
+  },
+  "h_m": {
+   "S1": 0.363,
+   "ST": 0.454
+  },
+  "sig_munte": {
+   "S1": 0.056,
+   "ST": 0.095
+  },
+  "sig_deal": {
+   "S1": 0.002,
+   "ST": 0.021
+  },
+  "sig_campie": {
+   "S1": 0.003,
+   "ST": 0.009
+  },
+  "eps": {
+   "S1": 0.023,
+   "ST": 0.046
+  }
+ }
+}

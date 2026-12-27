@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "eLoran UAV Simulator: altitude effect on the eLoran ground wave over low-conductivity mountainous terrain"
+type: software
+authors:
+  - family-names: "Gămulescu"
+    given-names: "Oliviu-Mihnea"
+    affiliation: "\"Constantin Brâncuși\" University of Târgu Jiu"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/olimihnea-spec/simulator-eloran-uav"
+url: "https://simulator-eloran-uav.streamlit.app/"
+keywords: [eLoran, ground-wave propagation, UAV, GNSS resilience, ground conductivity]
+references:
+  - type: generic
+    title: "Altitude dependence of eLoran ground-wave delay for UAV receivers over low-conductivity mountainous terrain: study plan"
+    authors:
+      - family-names: "Gămulescu"
+        given-names: "Oliviu-Mihnea"
+    year: 2026
+    doi: "10.17605/OSF.IO/DR5TP"

@@ -45,6 +45,24 @@ def afiseaza():
     c2.plotly_chart(_harta(p95, lat, lon, f"95 % horizontal error at {h} m above ground", "m", 60), width="stretch")
     st.caption("Grey cells: the limit is exceeded already at 500 m. Darker blue = higher allowed height (left) "
                "or larger error (right). Grid 0.01°.")
+    sens = incarca.ai_sensibilitate()
+    st.markdown("**Which input drives the error? Sobol sensitivity indices**")
+    et = {"lat": "latitude (place)", "lon": "longitude (place)", "h_m": "height above ground",
+          "sig_munte": "mountain conductivity", "sig_deal": "hill conductivity", "sig_campie": "plain conductivity",
+          "eps": "permittivity"}
+    fig = go.Figure()
+    for k, (nume, sursa) in enumerate((("total (direct simulator)", "direct"), ("first order (direct simulator)", "direct"),
+                                       ("total (AI emulator)", "emulator"))):
+        ind = "ST" if "total" in nume else "S1"
+        fig.add_bar(y=[et[n] for n in et], x=[sens[sursa][n][ind] for n in et], orientation="h", name=nume,
+                    marker_color=["#1f4e8c", "#8fb3de", "#bdbdbd"][k])
+    fig.update_layout(barmode="group", height=420, margin=dict(l=0, r=0, t=10, b=0), xaxis_title="share of error variance",
+                      yaxis_autorange="reversed", legend=dict(orientation="h", y=-0.2))
+    st.plotly_chart(fig, width="stretch")
+    st.caption(f"Direct simulator: N = {sens['N_direct']} (x 9 runs); AI emulator: N = {sens['N_emulator']}. "
+               "First-order indices agree between the two methods; the emulator underestimates the longitude interactions "
+               "(it smooths fine terrain detail), so the direct values are the reference. Inputs varied over the ranges of "
+               "the daily simulation (Saltelli 2010 / Jansen 1999 estimators).")
     st.markdown("**Is the AI learning? Test on each new day (data the model had not seen)**")
     rows = []
     for j in jur:
