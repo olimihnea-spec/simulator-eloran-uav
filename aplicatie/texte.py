@@ -23,10 +23,13 @@ la altitudinea unei drone, peste relief muntos slab conductor (Munții Parâng, 
 - efectul altitudinii depinde aproape numai de solul de sub antenă, nu de distanța până la stație;
 - trei metode independente concordă (LFMF, GRWAVE și formula DeMinco, cu diferențe de 1–10 %);
 - dacă solul e același spre toate stațiile, efectul îl preia ceasul receptorului; dacă solul
-  diferă pe direcții, eroarea orizontală crește cu altitudinea (zeci până la sute de metri, sintetic).
+  diferă pe direcții, eroarea orizontală crește cu altitudinea (zeci până la sute de metri în scenarii sintetice extreme);
+- solul contează pe o rază care crește cu altitudinea (verificat numeric cu teorema compensației): la 1000 m
+  ~1/2 din efect vine din primul kilometru și ~3/4 din primii 5 km; la Păpușa, cu această pondere, eroarea
+  orizontală estimată este ~1 m la 500 m și ~35 m la 1000 m (regulă de sol ilustrativă).
 
-**Ce rămâne deschis:** conductivitatea măsurată a solului în zonă, raza pe care contează
-solul de sub dronă și validarea prin zbor.
+**Ce rămâne deschis:** conductivitatea măsurată a solului în zonă, câmpul apropiat (altitudini mici, ~120 m)
+și validarea prin zbor.
 """
 
 DREPTURI = """

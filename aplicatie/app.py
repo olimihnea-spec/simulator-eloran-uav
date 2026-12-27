@@ -5,6 +5,7 @@ Ce face : orchestreaza 9 file (despre, calculator, sol omogen, lant 7990, DEM Pa
 Citeste : prin incarca.py (JSON precalculate) si fizica.py (formula DeMinco).
 Scrie   : nimic.
 Pornire : streamlit run aplicatie/app.py
+Apelat de: Streamlit (punct de intrare).
 Nota    : codul GRWAVE NU face parte din aplicatie (licenta neclarificata);
           aplicatia arata doar rezultatele lui precalculate.
 """
@@ -129,7 +130,9 @@ with file[4]:
     fig = px.line(sub, x="raza_km", y="eroare_oriz_m_neliniar", color="altitudine (m)", markers=True,
                   labels={"raza_km": "Raza locala (km)", "eroare_oriz_m_neliniar": "Eroare orizontala (m)"})
     st.plotly_chart(fig, width="stretch")
-    st.caption("Raza relevanta este inca deschisa (Wait 1961, sect. 5, de citit integral).")
+    st.caption("Raza fixa de mai sus e ilustrativa. Verificarea numerica (teorema compensatiei, pasii 13-14) arata ca "
+               "la 1000 m ~1/2 din efect vine din primul km si ~3/4 din primii 5 km; cu aceasta pondere, la Papusa "
+               "eroarea este ~1 m la 500 m si ~35 m la 1000 m.")
 
 # ---------------------------------------------------------------- texte statice
 with file[5]:
