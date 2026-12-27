@@ -81,7 +81,9 @@ def afiseaza():
     st.caption("Limits: the AI imitates the simulator, it does not learn from measurements. Recommendations inherit all "
                "simulator assumptions (hypothetical stations of chain 7990, ground classes from the IGME5000 1:5M geological map, "
                "conductivity ranges per class from literature, smooth Earth, "
-               "DeMinco height-gain formula, radial weighting). Heights below 500 m are excluded (method not reliable there). "
+               "DeMinco height-gain formula, which gives an effect up to about 10 % larger than LFMF on poorly conducting "
+               "ground and up to about 16 % (below 0.01 µs, about 3 m) on well-conducting ground at the station distances; "
+               "radial weighting). Heights below 500 m are excluded (method not reliable there). "
                "Since 27 Dec 2026 the ground classes come from geology (IGME5000) instead of the earlier altitude rule; "
                "the learning series restarted then. Data source: IGME5000 © BGR, Hannover, 2005. "
                "The geological map itself is not redistributed here.")

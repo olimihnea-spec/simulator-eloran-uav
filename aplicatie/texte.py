@@ -26,7 +26,8 @@ at drone altitude over low-conductivity mountainous terrain (Parâng Mountains, 
   differs by direction, the horizontal error grows with altitude (tens to hundreds of metres in extreme synthetic scenarios);
 - the ground matters within a radius that grows with altitude (checked numerically with the compensation theorem):
   at 1000 m, about 1/2 of the effect comes from the first kilometre and about 3/4 from the first 5 km; at Păpușa Peak,
-  with this weighting, the estimated horizontal error is about 1 m at 500 m and about 35 m at 1000 m (illustrative ground rule);
+  with this weighting and ground classes from geology (IGME5000), the estimated horizontal error is below 1 m at 500 m
+  and about 30 m at 1000 m (about 38 m at the car point);
 - the compensation method has an intrinsic bias of about 0.03 µs: usable at 1000 m (about 6 %), not at 120 m;
 - with ground classes from geology (IGME5000) instead of the altitude rule, the error changes markedly in places
   (e.g. at the car point at 1000 m: about 38 m instead of about 14 m); what matters most is where each rock type lies

@@ -35,7 +35,9 @@ streamlit run aplicatie/app.py
 ```
 
 ## Limits
-Working results, not yet confirmed by measurements. The altitude → conductivity rule is illustrative.
+Working results, not yet confirmed by measurements. Ground classes come from the IGME5000 1:5M geological map
+(data source: IGME5000 © BGR, Hannover, 2005; the map itself is not redistributed); conductivity values per class are
+uncertain and varied in the simulation.
 Teaching and research tool, not an operational navigation tool.
 
 ## Rights

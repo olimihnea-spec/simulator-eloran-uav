@@ -25,7 +25,8 @@ C_M_US = 299.792458  # metres per microsecond
 st.set_page_config(page_title="eLoran UAV Simulator", layout="wide")
 st.image(str(Path(__file__).parent / "imagini" / "eloran_interfata_en.webp"), width="stretch")
 st.title("eLoran simulator for drones – the altitude effect")
-st.caption("Working version, 27 December 2026. Research results, not yet confirmed by measurements. "
+st.caption(f"Working version 1.x; results last updated {incarca.ai_recomandari()['data']} (daily AI simulation). "
+           "Research results, not yet confirmed by measurements. "
            "© 2026 Oliviu-Mihnea Gămulescu, “Constantin Brâncuși” University of Târgu Jiu.")
 
 with st.sidebar:
@@ -57,7 +58,9 @@ height-gain factor with the ground under the receiver (DeMinco 1986 procedure).
 
 **Stated limits:**
 - the stations of chain 7990 are the former Loran-C stations, used only as a **hypothetical geometry**;
-- the altitude → conductivity rule is **illustrative**; Romania has no map in ITU-R P.832;
+- ground classes come from the **IGME5000 1:5M geological map** (crystalline / consolidated / unconsolidated), with
+  conductivity ranges per class from literature; Romania has no map in ITU-R P.832; the chain-7990 and Parang-terrain
+  tabs keep the earlier illustrative altitude rule as a historical step;
 - smooth Earth (terrain enters only through the ground under the receiver), no sky wave, no noise.
 """
     )
@@ -131,6 +134,8 @@ with file[5]:
 # ---------------------------------------------------------------- Parang terrain
 with file[6]:
     st.subheader("Real terrain (Copernicus DEM) and the radius within which the ground matters")
+    st.warning("Historical step (fixed radius, earlier illustrative altitude rule). Current results use radial "
+               "weighting and ground classes from geology (IGME5000): see the 3D view and AI tabs.")
     meta, df = incarca.raza_dem()
     df = incarca.en(df, "receptor", "ponderare", "dem")
     st.write("ILLUSTRATIVE ground rule: ≥1000 m → 0.1 mS/m; 500–1000 m → 1 mS/m; <500 m → 3 mS/m.")
@@ -144,8 +149,8 @@ with file[6]:
                   labels={"raza_km": "Local radius (km)", "eroare_oriz_m_neliniar": "Horizontal error (m)"})
     st.plotly_chart(fig, width="stretch")
     st.caption("The fixed radius above is illustrative. The numerical check (compensation theorem) shows that at 1000 m "
-               "about 1/2 of the effect comes from the first km and about 3/4 from the first 5 km; with this weighting, "
-               "the error at Papusa Peak is about 1 m at 500 m and about 35 m at 1000 m.")
+               "about 1/2 of the effect comes from the first km and about 3/4 from the first 5 km; with this weighting and "
+               "ground classes from geology, the error at Papusa Peak is below 1 m at 500 m and about 30 m at 1000 m.")
 
 # ---------------------------------------------------------------- static texts
 with file[7]:

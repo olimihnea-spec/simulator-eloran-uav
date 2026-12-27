@@ -60,5 +60,6 @@ def afiseaza():
     c1.markdown(_eticheta("Drone", d["lat"], d["lon"], d["teren_m"], agl, txt_d).replace("<br>", "  \n").replace("<b>", "**").replace("</b>", "**"))
     c2.markdown(_eticheta("Car", m["lat"], m["lon"], m["teren_m"], 1.5, "~0 m (the ASF map is made at ground level)").replace("<br>", "  \n").replace("<b>", "**").replace("</b>", "**"))
     st.caption(f"Vertical exaggeration about x3. The red arrow shows the error direction, magnified x{MARIRE}. "
-               "Errors estimated with radial weighting, hypothetical stations (chain 7990), illustrative ground rule. "
+               "Errors estimated with radial weighting, hypothetical stations (chain 7990), ground classes from geology "
+               "(IGME5000, nominal 0.1 / 1 / 3 mS/m; data source: IGME5000 © BGR, Hannover, 2005). "
                "Terrain: Copernicus DEM GLO-30 (c) DLR e.V. / Airbus, resampled.")
