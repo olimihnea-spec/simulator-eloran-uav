@@ -39,5 +39,19 @@
    "P95_abs_m": 30.948
   },
   "acoperire_p95_zi_noua": 0.878
+ },
+ {
+  "data": "2026-12-30",
+  "scenarii_noi": 3000,
+  "scenarii_total": 12000,
+  "test_zi_noua_emulator": {
+   "MAE_m": 1.458,
+   "P95_abs_m": 5.644
+  },
+  "test_zi_noua_reper_media": {
+   "MAE_m": 11.632,
+   "P95_abs_m": 31.616
+  },
+  "acoperire_p95_zi_noua": 0.884
  }
 ]
