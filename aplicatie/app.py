@@ -1,6 +1,6 @@
 """app.py - eLoran UAV Simulator: altitude effect on the ground wave (English interface).
 
-Ce face : orchestrates 11 tabs (3D view, AI daily simulation, about, calculator, homogeneous ground, chain 7990, Parang terrain,
+Ce face : orchestrates 12 tabs (3D view, instruments (simulated), AI daily simulation, about, calculator, homogeneous ground, chain 7990, Parang terrain,
           research and rights, legislation, references, GDPR).
 Citeste : via incarca.py (precomputed JSON) and fizica.py (DeMinco formula).
 Scrie   : nothing.
@@ -19,6 +19,7 @@ import texte
 import vedere3d
 import ai_fila
 import sezon_dif
+import instrumente
 from fizica import dtau_deminco_us
 
 C_M_US = 299.792458  # metres per microsecond
@@ -35,7 +36,7 @@ with st.sidebar:
     st.markdown(texte.AUTOR)
     st.caption("© 2026 Oliviu-Mihnea Gămulescu. Scientific content: all rights reserved. Code: MIT.")
 
-file = st.tabs(["3D view", "AI daily simulation", "About", "Calculator", "Homogeneous ground", "Chain 7990 (hypothetical)", "Parang terrain",
+file = st.tabs(["3D view", "Instruments (simulated)", "AI daily simulation", "About", "Calculator", "Homogeneous ground", "Chain 7990 (hypothetical)", "Parang terrain",
                 "Research and rights", "Legislation", "References", "Privacy (GDPR)"])
 
 # ---------------------------------------------------------------- 3D view
@@ -44,12 +45,16 @@ with file[0]:
     sezon_dif.afiseaza()
     sezon_dif.subteran()
 
-# ---------------------------------------------------------------- AI daily simulation
+# ---------------------------------------------------------------- Instruments (simulated)
 with file[1]:
+    instrumente.afiseaza()
+
+# ---------------------------------------------------------------- AI daily simulation
+with file[2]:
     ai_fila.afiseaza()
 
 # ---------------------------------------------------------------- About
-with file[2]:
+with file[3]:
     st.markdown(
         """
 **The question:** how much does the eLoran (100 kHz) signal delay change when the receiver
@@ -69,7 +74,7 @@ height-gain factor with the ground under the receiver (DeMinco 1986 procedure).
     )
 
 # ---------------------------------------------------------------- Calculator
-with file[3]:
+with file[4]:
     st.subheader("Height-gain factor (DeMinco formula), computed live")
     c1, c2, c3 = st.columns(3)
     sigma_ms = c1.select_slider("Ground conductivity (mS/m)", [0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0], value=0.3)
@@ -94,7 +99,7 @@ with file[3]:
     st.caption("DeMinco – LFMF difference: 1–10 %. On very poorly conducting ground the permittivity also matters.")
 
 # ---------------------------------------------------------------- Homogeneous ground
-with file[4]:
+with file[5]:
     st.subheader("Homogeneous ground: GRWAVE and LFMF (precomputed)")
     df = incarca.omogen()
     d = st.select_slider("Distance to station (km)", sorted(df.d_km.unique()), value=500)
@@ -111,7 +116,7 @@ with file[4]:
     st.dataframe(tab, hide_index=True, width="stretch")
 
 # ---------------------------------------------------------------- Chain 7990
-with file[5]:
+with file[6]:
     st.subheader("Position error with the geometry of the former chain 7990 (hypothetical)")
     meta, df = incarca.pozitie_lant()
     df = incarca.en(df, "scenariu")
@@ -135,7 +140,7 @@ with file[5]:
     st.caption("When the ground is the same towards all stations, the effect is common and the receiver clock absorbs it.")
 
 # ---------------------------------------------------------------- Parang terrain
-with file[6]:
+with file[7]:
     st.subheader("Real terrain (Copernicus DEM) and the radius within which the ground matters")
     st.warning("Historical step (fixed radius, earlier illustrative altitude rule). Current results use radial "
                "weighting and ground classes from geology (IGME5000): see the 3D view and AI tabs.")
@@ -156,12 +161,12 @@ with file[6]:
                "ground classes from geology, the error at Papusa Peak is below 1 m at 500 m and about 30 m at 1000 m.")
 
 # ---------------------------------------------------------------- static texts
-with file[7]:
+with file[8]:
     st.markdown(texte.CERCETARE)
     st.markdown(texte.DREPTURI)
-with file[8]:
-    st.markdown(texte.LEGISLATIE)
 with file[9]:
-    st.markdown(texte.BIBLIOGRAFIE)
+    st.markdown(texte.LEGISLATIE)
 with file[10]:
+    st.markdown(texte.BIBLIOGRAFIE)
+with file[11]:
     st.markdown(texte.GDPR)
